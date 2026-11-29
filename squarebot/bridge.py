@@ -195,6 +195,9 @@ def cover_path(data, story):
         if not data.get("image_base64"):
             raise ValueError("An article cover is required")
         return None
+    # An explicit news fallback is a neutral editorial cover, not an invented event image.
+    if story.kind == "news" and symbol == "NEWS" and not data.get("image_base64"):
+        return COVER_DIR / "NEWS.jpg"
     if (data.get("image_base64") or story.kind == "news" or not isinstance(symbol, str)
             or not re.fullmatch(r"[A-Z0-9]{1,20}", symbol) or symbol != story.symbols[0]):
         raise ValueError("Catalog cover must match the primary market symbol")
