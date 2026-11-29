@@ -189,6 +189,23 @@ class BridgeTest(unittest.TestCase):
         self.assertNotIn("TP1", (self.output / "post.txt").read_text())
         self.assertTrue((self.output / "post.jpg").exists())
 
+    def test_news_fallback_cover_without_image_bytes(self):
+        self.story["kind"] = "news"
+        self.draft.pop("plan")
+        self.draft.pop("image_base64")
+        self.draft["cover_symbol"] = "NEWS"
+        self.save()
+        with patch.object(bridge, "COVER_DIR", self.root / "empty"):
+            with patch("publisher.publish") as send:
+                bridge.deliver(self.root, self.output, live=False)
+            send.assert_not_called()
+        with Image.open(self.output / "post.jpg") as cover:
+            self.assertEqual(cover.size, (1200, 675))
+        self.draft["cover_symbol"] = "BTC"
+        self.save()
+        with self.assertRaisesRegex(ValueError, "must match"):
+            bridge.deliver(self.root, self.output, live=False)
+
     def test_legacy_draft_does_not_publish(self):
         self.draft["schema"] = 1
         self.save()
