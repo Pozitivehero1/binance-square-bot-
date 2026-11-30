@@ -1,27 +1,55 @@
 {
   "schema": 1,
-  "created_at": "2026-11-30T12:21:10.021263+00:00",
+  "created_at": "2026-11-30T12:41:09.217614+00:00",
   "stories": [
     {
-      "id": "cd0a95ae4fe69b35",
+      "id": "abe0e1268d923d83",
+      "kind": "reversal",
+      "symbols": [
+        "EUL"
+      ],
+      "headline": "Падение полностью перекрыло рост предыдущего часа.",
+      "facts": {
+        "f1": "$EUL: изменение за час -25.60%.",
+        "f2": "$EUL: за предшествующий час изменение составляло +3.05%.",
+        "f3": "$EUL: изменение за два часа -23.33%.",
+        "f4": "Падение полностью перекрыло рост предыдущего часа.",
+        "low_1h": "$EUL: минимум 1.166 USDT за час.",
+        "high_1h": "$EUL: максимум 1.595 USDT за час.",
+        "low_4h": "$EUL: минимум 1.166 USDT за четыре часа.",
+        "high_4h": "$EUL: максимум 1.597 USDT за четыре часа.",
+        "low_24h": "$EUL: минимум 0.654 USDT за двадцать четыре часа.",
+        "high_24h": "$EUL: максимум 1.597 USDT за двадцать четыре часа.",
+        "last_close": "$EUL: последнее закрытие 1.183 USDT."
+      },
+      "observed_at": "2026-11-30T12:40:00+00:00",
+      "score": 67.20530731398495,
+      "source_url": "",
+      "source_text": "",
+      "event_key": "reversal:EUL:down:2026-11-30-12",
+      "chart_symbol": "EULUSDT",
+      "range_level": null
+    },
+    {
+      "id": "8b634af86ca0c506",
       "kind": "mover",
       "symbols": [
         "EUL"
       ],
       "headline": "Движение цены в контексте последних часов",
       "facts": {
-        "f1": "$EUL: изменение за час -12.63%.",
-        "f2": "$EUL: изменение за четыре часа +0.47%.",
-        "low_1h": "$EUL: минимум 1.288 USDT за час.",
-        "high_1h": "$EUL: максимум 1.597 USDT за час.",
-        "low_4h": "$EUL: минимум 1.241 USDT за четыре часа.",
+        "f1": "$EUL: изменение за час -25.60%.",
+        "f2": "$EUL: изменение за четыре часа -10.11%.",
+        "low_1h": "$EUL: минимум 1.166 USDT за час.",
+        "high_1h": "$EUL: максимум 1.595 USDT за час.",
+        "low_4h": "$EUL: минимум 1.166 USDT за четыре часа.",
         "high_4h": "$EUL: максимум 1.597 USDT за четыре часа.",
-        "low_24h": "$EUL: минимум 0.653 USDT за двадцать четыре часа.",
+        "low_24h": "$EUL: минимум 0.654 USDT за двадцать четыре часа.",
         "high_24h": "$EUL: максимум 1.597 USDT за двадцать четыре часа.",
-        "last_close": "$EUL: последнее закрытие 1.294 USDT."
+        "last_close": "$EUL: последнее закрытие 1.183 USDT."
       },
-      "observed_at": "2026-11-30T12:20:00+00:00",
-      "score": 62.15179260923429,
+      "observed_at": "2026-11-30T12:40:00+00:00",
+      "score": 62.205307313984946,
       "source_url": "",
       "source_text": "",
       "event_key": "mover:EUL:down:2026-11-30-12",
@@ -29,25 +57,78 @@
       "range_level": null
     },
     {
-      "id": "ba994b5f0ef680d2",
+      "id": "9d3f0c0296f57665",
+      "kind": "range_break",
+      "symbols": [
+        "ROBO"
+      ],
+      "headline": "Закрытие за пределами предыдущего суточного диапазона",
+      "facts": {
+        "f1": "$ROBO: изменение за час -2.09%.",
+        "f2": "$ROBO: последняя пятиминутная свеча закрылась ниже минимума предыдущих двадцати четырёх часов (0.0033 USDT).",
+        "f3": "$ROBO: цена закрытия пятиминутной свечи 0.00328 USDT.",
+        "low_1h": "$ROBO: минимум 0.00327 USDT за час.",
+        "high_1h": "$ROBO: максимум 0.0034 USDT за час.",
+        "low_4h": "$ROBO: минимум 0.00327 USDT за четыре часа.",
+        "high_4h": "$ROBO: максимум 0.00347 USDT за четыре часа.",
+        "low_24h": "$ROBO: минимум 0.00327 USDT за двадцать четыре часа.",
+        "high_24h": "$ROBO: максимум 0.00526 USDT за двадцать четыре часа.",
+        "last_close": "$ROBO: последнее закрытие 0.00328 USDT."
+      },
+      "observed_at": "2026-11-30T12:40:00+00:00",
+      "score": 61.41711525347545,
+      "source_url": "",
+      "source_text": "",
+      "event_key": "range_break:ROBO:down:2026-11-30-12",
+      "chart_symbol": "ROBOUSDT",
+      "range_level": 0.0033
+    },
+    {
+      "id": "dcc74a75429c58d4",
+      "kind": "mover",
+      "symbols": [
+        "INIT"
+      ],
+      "headline": "Движение цены в контексте последних часов",
+      "facts": {
+        "f1": "$INIT: изменение за час +3.89%.",
+        "f2": "$INIT: изменение за четыре часа +1.55%.",
+        "low_1h": "$INIT: минимум 0.0891 USDT за час.",
+        "high_1h": "$INIT: максимум 0.09382 USDT за час.",
+        "low_4h": "$INIT: минимум 0.08709 USDT за четыре часа.",
+        "high_4h": "$INIT: максимум 0.09593 USDT за четыре часа.",
+        "low_24h": "$INIT: минимум 0.08709 USDT за двадцать четыре часа.",
+        "high_24h": "$INIT: максимум 0.10236 USDT за двадцать четыре часа.",
+        "last_close": "$INIT: последнее закрытие 0.0929 USDT."
+      },
+      "observed_at": "2026-11-30T12:40:00+00:00",
+      "score": 48.168394216331194,
+      "source_url": "",
+      "source_text": "",
+      "event_key": "mover:INIT:up:2026-11-30-12",
+      "chart_symbol": "INITUSDT",
+      "range_level": null
+    },
+    {
+      "id": "c3aae95deae95fe7",
       "kind": "mover",
       "symbols": [
         "RE"
       ],
       "headline": "Движение цены в контексте последних часов",
       "facts": {
-        "f1": "$RE: изменение за час +36.80%.",
-        "f2": "$RE: изменение за четыре часа +51.16%.",
-        "low_1h": "$RE: минимум 0.2319 USDT за час.",
+        "f1": "$RE: изменение за час +3.62%.",
+        "f2": "$RE: изменение за четыре часа +15.02%.",
+        "low_1h": "$RE: минимум 0.2427 USDT за час.",
         "high_1h": "$RE: максимум 0.3297 USDT за час.",
-        "low_4h": "$RE: минимум 0.2118 USDT за четыре часа.",
+        "low_4h": "$RE: минимум 0.2127 USDT за четыре часа.",
         "high_4h": "$RE: максимум 0.3297 USDT за четыре часа.",
-        "low_24h": "$RE: минимум 0.1922 USDT за двадцать четыре часа.",
+        "low_24h": "$RE: минимум 0.1927 USDT за двадцать четыре часа.",
         "high_24h": "$RE: максимум 0.3297 USDT за двадцать четыре часа.",
-        "last_close": "$RE: последнее закрытие 0.3253 USDT."
+        "last_close": "$RE: последнее закрытие 0.2519 USDT."
       },
-      "observed_at": "2026-11-30T12:20:00+00:00",
-      "score": 60.81637167095613,
+      "observed_at": "2026-11-30T12:40:00+00:00",
+      "score": 47.525101445083784,
       "source_url": "",
       "source_text": "",
       "event_key": "mover:RE:up:2026-11-30-12",
@@ -55,118 +136,7 @@
       "range_level": null
     },
     {
-      "id": "325aaa14d01c464d",
-      "kind": "reversal",
-      "symbols": [
-        "ZEC"
-      ],
-      "headline": "Падение полностью перекрыло рост предыдущего часа.",
-      "facts": {
-        "f1": "$ZEC: изменение за час -1.90%.",
-        "f2": "$ZEC: за предшествующий час изменение составляло +1.78%.",
-        "f3": "$ZEC: изменение за два часа -0.16%.",
-        "f4": "Падение полностью перекрыло рост предыдущего часа.",
-        "low_1h": "$ZEC: минимум 755.62 USDT за час.",
-        "high_1h": "$ZEC: максимум 776.05 USDT за час.",
-        "low_4h": "$ZEC: минимум 746.87 USDT за четыре часа.",
-        "high_4h": "$ZEC: максимум 779.1 USDT за четыре часа.",
-        "low_24h": "$ZEC: минимум 711.85 USDT за двадцать четыре часа.",
-        "high_24h": "$ZEC: максимум 787 USDT за двадцать четыре часа.",
-        "last_close": "$ZEC: последнее закрытие 759.8 USDT."
-      },
-      "observed_at": "2026-11-30T12:20:00+00:00",
-      "score": 60.101394259207964,
-      "source_url": "",
-      "source_text": "",
-      "event_key": "reversal:ZEC:down:2026-11-30-12",
-      "chart_symbol": "ZECUSDT",
-      "range_level": null
-    },
-    {
-      "id": "cc943cec2499d872",
-      "kind": "range_break",
-      "symbols": [
-        "ROBO"
-      ],
-      "headline": "Закрытие за пределами предыдущего суточного диапазона",
-      "facts": {
-        "f1": "$ROBO: изменение за час -1.19%.",
-        "f2": "$ROBO: последняя пятиминутная свеча закрылась ниже минимума предыдущих двадцати четырёх часов (0.00334 USDT).",
-        "f3": "$ROBO: цена закрытия пятиминутной свечи 0.00332 USDT.",
-        "low_1h": "$ROBO: минимум 0.00331 USDT за час.",
-        "high_1h": "$ROBO: максимум 0.0034 USDT за час.",
-        "low_4h": "$ROBO: минимум 0.00331 USDT за четыре часа.",
-        "high_4h": "$ROBO: максимум 0.00348 USDT за четыре часа.",
-        "low_24h": "$ROBO: минимум 0.00331 USDT за двадцать четыре часа.",
-        "high_24h": "$ROBO: максимум 0.00526 USDT за двадцать четыре часа.",
-        "last_close": "$ROBO: последнее закрытие 0.00332 USDT."
-      },
-      "observed_at": "2026-11-30T12:20:00+00:00",
-      "score": 58.72090177321323,
-      "source_url": "",
-      "source_text": "",
-      "event_key": "range_break:ROBO:down:2026-11-30-12",
-      "chart_symbol": "ROBOUSDT",
-      "range_level": 0.00334
-    },
-    {
-      "id": "cc2be17f5d943736",
-      "kind": "reversal",
-      "symbols": [
-        "INIT"
-      ],
-      "headline": "Отскок полностью перекрыл падение предыдущего часа.",
-      "facts": {
-        "f1": "$INIT: изменение за час +2.03%.",
-        "f2": "$INIT: за предшествующий час изменение составляло -1.50%.",
-        "f3": "$INIT: изменение за два часа +0.50%.",
-        "f4": "Отскок полностью перекрыл падение предыдущего часа.",
-        "low_1h": "$INIT: минимум 0.08899 USDT за час.",
-        "high_1h": "$INIT: максимум 0.09212 USDT за час.",
-        "low_4h": "$INIT: минимум 0.08709 USDT за четыре часа.",
-        "high_4h": "$INIT: максимум 0.09593 USDT за четыре часа.",
-        "low_24h": "$INIT: минимум 0.08709 USDT за двадцать четыре часа.",
-        "high_24h": "$INIT: максимум 0.10236 USDT за двадцать четыре часа.",
-        "last_close": "$INIT: последнее закрытие 0.09082 USDT."
-      },
-      "observed_at": "2026-11-30T12:20:00+00:00",
-      "score": 56.73257089439045,
-      "source_url": "",
-      "source_text": "",
-      "event_key": "reversal:INIT:up:2026-11-30-12",
-      "chart_symbol": "INITUSDT",
-      "range_level": null
-    },
-    {
-      "id": "d7d12bcc5777d790",
-      "kind": "reversal",
-      "symbols": [
-        "MUB"
-      ],
-      "headline": "Падение полностью перекрыло рост предыдущего часа.",
-      "facts": {
-        "f1": "$MUB: изменение за час -1.04%.",
-        "f2": "$MUB: за предшествующий час изменение составляло +0.76%.",
-        "f3": "$MUB: изменение за два часа -0.29%.",
-        "f4": "Падение полностью перекрыло рост предыдущего часа.",
-        "low_1h": "$MUB: минимум 670.28 USDT за час.",
-        "high_1h": "$MUB: максимум 681.98 USDT за час.",
-        "low_4h": "$MUB: минимум 669.48 USDT за четыре часа.",
-        "high_4h": "$MUB: максимум 684.25 USDT за четыре часа.",
-        "low_24h": "$MUB: минимум 653.15 USDT за двадцать четыре часа.",
-        "high_24h": "$MUB: максимум 685.3 USDT за двадцать четыре часа.",
-        "last_close": "$MUB: последнее закрытие 674.34 USDT."
-      },
-      "observed_at": "2026-11-30T12:20:00+00:00",
-      "score": 53.858070136572366,
-      "source_url": "",
-      "source_text": "",
-      "event_key": "reversal:MUB:down:2026-11-30-12",
-      "chart_symbol": "MUBUSDT",
-      "range_level": null
-    },
-    {
-      "id": "b2569e8eaa675c0d",
+      "id": "4ab02dd6cdf1caf0",
       "kind": "market_map",
       "symbols": [
         "BTC",
@@ -174,19 +144,19 @@
       ],
       "headline": "Рынок целиком: лидеры и ширина движения",
       "facts": {
-        "f1": "$BTC: изменение за час -0.74%.",
-        "f2": "$ETH: изменение за час -0.78%.",
-        "f3": "За час среди 40 ликвидных пар Binance выросли 3, снизились 34, без изменения 3.",
+        "f1": "$BTC: изменение за час -0.40%.",
+        "f2": "$ETH: изменение за час -0.42%.",
+        "f3": "За час среди 40 ликвидных пар Binance выросли 6, снизились 32, без изменения 2.",
         "low_1h": "$BTC: минимум 59005 USDT за час.",
-        "high_1h": "$BTC: максимум 59775.83 USDT за час.",
+        "high_1h": "$BTC: максимум 59683.9 USDT за час.",
         "low_4h": "$BTC: минимум 59005 USDT за четыре часа.",
         "high_4h": "$BTC: максимум 59792 USDT за четыре часа.",
-        "low_24h": "$BTC: минимум 58700.02 USDT за двадцать четыре часа.",
+        "low_24h": "$BTC: минимум 58764.06 USDT за двадцать четыре часа.",
         "high_24h": "$BTC: максимум 61000 USDT за двадцать четыре часа.",
-        "last_close": "$BTC: последнее закрытие 59290.69 USDT."
+        "last_close": "$BTC: последнее закрытие 59392.09 USDT."
       },
-      "observed_at": "2026-11-30T12:20:00+00:00",
-      "score": 48.686522378881726,
+      "observed_at": "2026-11-30T12:40:00+00:00",
+      "score": 46.99488512493712,
       "source_url": "",
       "source_text": "",
       "event_key": "market_map:BTC,ETH:broad_down:2026-11-30-12",
@@ -194,55 +164,29 @@
       "range_level": null
     },
     {
-      "id": "165a3a9d93eec72d",
+      "id": "1e41598b33eff4b1",
       "kind": "mover",
       "symbols": [
         "BTC"
       ],
       "headline": "Движение цены в контексте последних часов",
       "facts": {
-        "f1": "$BTC: изменение за час -0.74%.",
-        "f2": "$BTC: изменение за четыре часа -0.48%.",
+        "f1": "$BTC: изменение за час -0.40%.",
+        "f2": "$BTC: изменение за четыре часа -0.22%.",
         "low_1h": "$BTC: минимум 59005 USDT за час.",
-        "high_1h": "$BTC: максимум 59775.83 USDT за час.",
+        "high_1h": "$BTC: максимум 59683.9 USDT за час.",
         "low_4h": "$BTC: минимум 59005 USDT за четыре часа.",
         "high_4h": "$BTC: максимум 59792 USDT за четыре часа.",
-        "low_24h": "$BTC: минимум 58700.02 USDT за двадцать четыре часа.",
+        "low_24h": "$BTC: минимум 58764.06 USDT за двадцать четыре часа.",
         "high_24h": "$BTC: максимум 61000 USDT за двадцать четыре часа.",
-        "last_close": "$BTC: последнее закрытие 59290.69 USDT."
+        "last_close": "$BTC: последнее закрытие 59392.09 USDT."
       },
-      "observed_at": "2026-11-30T12:20:00+00:00",
-      "score": 48.12048979687199,
+      "observed_at": "2026-11-30T12:40:00+00:00",
+      "score": 46.7683474665603,
       "source_url": "",
       "source_text": "",
       "event_key": "mover:BTC:down:2026-11-30-12",
       "chart_symbol": "BTCUSDT",
-      "range_level": null
-    },
-    {
-      "id": "910741651069648c",
-      "kind": "mover",
-      "symbols": [
-        "ETH"
-      ],
-      "headline": "Движение цены в контексте последних часов",
-      "facts": {
-        "f1": "$ETH: изменение за час -0.78%.",
-        "f2": "$ETH: изменение за четыре часа -0.58%.",
-        "low_1h": "$ETH: минимум 1642.6 USDT за час.",
-        "high_1h": "$ETH: максимум 1666.7 USDT за час.",
-        "low_4h": "$ETH: минимум 1642.6 USDT за четыре часа.",
-        "high_4h": "$ETH: максимум 1668 USDT за четыре часа.",
-        "low_24h": "$ETH: минимум 1620 USDT за двадцать четыре часа.",
-        "high_24h": "$ETH: максимум 1691.27 USDT за двадцать четыре часа.",
-        "last_close": "$ETH: последнее закрытие 1651.44 USDT."
-      },
-      "observed_at": "2026-11-30T12:20:00+00:00",
-      "score": 47.11776439206328,
-      "source_url": "",
-      "source_text": "",
-      "event_key": "mover:ETH:down:2026-11-30-12",
-      "chart_symbol": "ETHUSDT",
       "range_level": null
     },
     {
@@ -254,7 +198,7 @@
       "headline": "Bitcoin ETFs near $6B in outflows before November’s final session",
       "facts": {},
       "observed_at": "2026-11-30T09:09:56+00:00",
-      "score": 63.813796080833335,
+      "score": 63.48108772194445,
       "source_url": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session",
       "source_text": "Bitcoin ETFs near $6B in outflows before November’s final session Bitcoin ETFs recorded five consecutive weeks of outflows as November withdrawals reached $5.78 billion and",
       "event_key": "news:e5b627deb3e713dc",
@@ -270,7 +214,7 @@
       "headline": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
       "facts": {},
       "observed_at": "2026-11-30T05:13:26+00:00",
-      "score": 59.8721040975,
+      "score": 59.53937176583333,
       "source_url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
       "source_text": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger The upgrade lets XRP and stablecoin holders fund loans to businesses that",
       "event_key": "news:aac924ae3ddc84d8",
@@ -286,7 +230,7 @@
       "headline": "Bitcoin drops to $59,000 as AI rebound lifts Asian stocks",
       "facts": {},
       "observed_at": "2026-11-30T04:15:23+00:00",
-      "score": 58.9046040975,
+      "score": 58.571871765833336,
       "source_url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-climbs-back-above-usd60-000-as-ai-rebound-lifts-asian-stocks",
       "source_text": "Bitcoin drops to $59,000 as AI rebound lifts Asian stocks Bitcoin gave up most of an early climb to $60,500, while one analyst said the",
       "event_key": "news:9eea46efa90449f6",
