@@ -153,8 +153,8 @@ def format_plan(plan, story):
     return "\n\n".join(line if line.endswith(".") else line + "." for line in lines)
 
 
-def load_draft(root, now):
-    path = root / "bridge/draft.json"
+def load_draft(root, now, draft_path=None):
+    path = root / "bridge/draft.json" if draft_path is None else draft_path
     if not path.is_file():
         return None
     if path.stat().st_size > MAX_DRAFT_BYTES:
@@ -254,8 +254,8 @@ def prepare_image(data, output, catalog_cover=None):
         return str(path)
 
 
-def deliver(root, output, live):
-    package = load_draft(root, utcnow())
+def deliver(root, output, live, draft_path=None):
+    package = load_draft(root, utcnow(), draft_path)
     if package is None:
         LOG.info("No fresh draft to deliver")
         return
@@ -319,6 +319,7 @@ def main():
     parser.add_argument("mode", choices=("collect", "preview", "publish"))
     parser.add_argument("data", type=Path)
     parser.add_argument("--output", type=Path, default=Path("state/bridge-preview"))
+    parser.add_argument("--draft", type=Path, help="Override the legacy Git draft; never fall back if absent")
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO)
     if args.mode == "collect":
@@ -326,7 +327,7 @@ def main():
         return
     if args.mode == "publish" and os.getenv("SQUARE_BRIDGE_LIVE") != "1":
         parser.error("SQUARE_BRIDGE_LIVE must be 1 for publication")
-    deliver(args.data, args.output, live=args.mode == "publish")
+    deliver(args.data, args.output, live=args.mode == "publish", draft_path=args.draft)
 
 
 if __name__ == "__main__":

@@ -128,11 +128,13 @@ jobs:
     timeout-minutes: 10
     permissions:
       contents: write
+      id-token: write
     env:
       SQUARE_BRIDGE_LIVE: ${{ github.event_name == 'workflow_dispatch' && (vars.SQUARE_BRIDGE_LIVE || '1') || '0' }}
       SQUARE_SKILL_DIR: ${{ github.workspace }}/.agents/skills/square-post
       SQUARE_PROFILE_UID: "6w3LNrVCJ9O4VGhRSf6oug"
       MPLBACKEND: Agg
+      SQUARE_DRIVE_MODE: ${{ vars.SQUARE_DRIVE_MODE }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
@@ -147,7 +149,7 @@ jobs:
       - name: Set up bridge
         run: |
           python -m pip install -r requirements.txt
-          python -m unittest squarebot.bridge_test
+          python -m unittest squarebot.bridge_test squarebot.drive_queue_test
           git -C bridge-data config user.name "github-actions[bot]"
           git -C bridge-data config user.email "41898282+github-actions[bot]@users.noreply.github.com"
       - uses: actions/setup-node@v4
@@ -159,16 +161,49 @@ jobs:
         run: |
           npx --yes skills add https://github.com/binance/binance-skills-hub --skill square-post -y
           test -f "$SQUARE_SKILL_DIR/scripts/post-image.mjs"
+      - name: Authenticate to the private Drive folder
+        id: drive-auth
+        continue-on-error: ${{ env.SQUARE_DRIVE_MODE == 'shadow' }}
+        if: env.SQUARE_DRIVE_MODE == 'shadow' || env.SQUARE_DRIVE_MODE == 'live'
+        uses: google-github-actions/auth@v3
+        with:
+          workload_identity_provider: ${{ vars.SQUARE_DRIVE_WIF_PROVIDER }}
+          service_account: ${{ vars.SQUARE_DRIVE_SERVICE_ACCOUNT }}
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/drive.readonly
+          create_credentials_file: false
+      - name: Read Drive draft
+        id: drive-read
+        continue-on-error: ${{ env.SQUARE_DRIVE_MODE == 'shadow' }}
+        if: (env.SQUARE_DRIVE_MODE == 'shadow' || env.SQUARE_DRIVE_MODE == 'live') && steps.drive-auth.outcome == 'success'
+        env:
+          SQUARE_DRIVE_TOKEN: ${{ steps.drive-auth.outputs.access_token }}
+          SQUARE_DRIVE_FOLDER_ID: ${{ vars.SQUARE_DRIVE_FOLDER_ID }}
+        run: python -m squarebot.drive_queue "$RUNNER_TEMP/square-drive-draft.json"
+      - name: Preview the Drive route without publishing
+        continue-on-error: true
+        if: env.SQUARE_DRIVE_MODE == 'shadow' && steps.drive-read.outcome == 'success'
+        run: python -m squarebot.bridge preview bridge-data --draft "$RUNNER_TEMP/square-drive-draft.json" --output "$RUNNER_TEMP/square-drive-preview"
       - name: Deliver queued draft
         if: env.SQUARE_BRIDGE_LIVE == '1' && !inputs.dry_run
         env:
           SQUARE_API: ${{ secrets.SQUARE_API }}
-        run: python -m squarebot.bridge publish bridge-data
+        run: |
+          if [ "$SQUARE_DRIVE_MODE" = live ]; then
+            python -m squarebot.bridge publish bridge-data --draft "$RUNNER_TEMP/square-drive-draft.json"
+          else
+            python -m squarebot.bridge publish bridge-data
+          fi
       - name: Validate queued draft
         if: env.SQUARE_BRIDGE_LIVE != '1' || inputs.dry_run
-        run: python -m squarebot.bridge preview bridge-data
+        run: |
+          if [ "$SQUARE_DRIVE_MODE" = live ]; then
+            python -m squarebot.bridge preview bridge-data --draft "$RUNNER_TEMP/square-drive-draft.json" --output "$RUNNER_TEMP/square-drive-preview"
+          else
+            python -m squarebot.bridge preview bridge-data
+          fi
       - name: Save preview
-        if: "!cancelled() && (env.SQUARE_BRIDGE_LIVE != '1' || inputs.dry_run)"
+        if: "!cancelled() && env.SQUARE_DRIVE_MODE != 'live' && (env.SQUARE_BRIDGE_LIVE != '1' || inputs.dry_run)"
         uses: actions/upload-artifact@v4
         with:
           name: square-bridge-preview
