@@ -1,63 +1,37 @@
 {
   "schema": 1,
-  "created_at": "2026-12-05T13:21:05.076808+00:00",
+  "created_at": "2026-12-05T13:41:10.626340+00:00",
   "stories": [
     {
-      "id": "82af862aa6482c12",
-      "kind": "mover",
-      "symbols": [
-        "ETH"
-      ],
-      "headline": "Движение цены в контексте последних часов",
-      "facts": {
-        "f1": "$ETH: изменение за час -6.20%.",
-        "f2": "$ETH: изменение за четыре часа -8.88%.",
-        "low_1h": "$ETH: минимум 1243.2 USDT за час.",
-        "high_1h": "$ETH: максимум 1360.9 USDT за час.",
-        "low_4h": "$ETH: минимум 1243.2 USDT за четыре часа.",
-        "high_4h": "$ETH: максимум 1424.1 USDT за четыре часа.",
-        "low_24h": "$ETH: минимум 1243.2 USDT за двадцать четыре часа.",
-        "high_24h": "$ETH: максимум 1597.87 USDT за двадцать четыре часа.",
-        "last_close": "$ETH: последнее закрытие 1272.1 USDT."
-      },
-      "observed_at": "2026-12-05T13:20:00+00:00",
-      "score": 71.17717411724848,
-      "source_url": "",
-      "source_text": "",
-      "event_key": "mover:ETH:down:2026-12-05-13",
-      "chart_symbol": "ETHUSDT",
-      "range_level": null
-    },
-    {
-      "id": "954a62d25f3eb0dc",
+      "id": "a577e5064eb92eb7",
       "kind": "reversal",
       "symbols": [
-        "ALGO"
+        "STRK"
       ],
-      "headline": "Падение полностью перекрыло рост предыдущего часа.",
+      "headline": "Отскок полностью перекрыл падение предыдущего часа.",
       "facts": {
-        "f1": "$ALGO: изменение за час -5.38%.",
-        "f2": "$ALGO: за предшествующий час изменение составляло +1.17%.",
-        "f3": "$ALGO: изменение за два часа -4.28%.",
-        "f4": "Падение полностью перекрыло рост предыдущего часа.",
-        "low_1h": "$ALGO: минимум 0.098 USDT за час.",
-        "high_1h": "$ALGO: максимум 0.1044 USDT за час.",
-        "low_4h": "$ALGO: минимум 0.098 USDT за четыре часа.",
-        "high_4h": "$ALGO: максимум 0.1055 USDT за четыре часа.",
-        "low_24h": "$ALGO: минимум 0.0883 USDT за двадцать четыре часа.",
-        "high_24h": "$ALGO: максимум 0.1092 USDT за двадцать четыре часа.",
-        "last_close": "$ALGO: последнее закрытие 0.0985 USDT."
+        "f1": "$STRK: изменение за час +4.77%.",
+        "f2": "$STRK: за предшествующий час изменение составляло -0.90%.",
+        "f3": "$STRK: изменение за два часа +3.82%.",
+        "f4": "Отскок полностью перекрыл падение предыдущего часа.",
+        "low_1h": "$STRK: минимум 0.03775 USDT за час.",
+        "high_1h": "$STRK: максимум 0.04174 USDT за час.",
+        "low_4h": "$STRK: минимум 0.03775 USDT за четыре часа.",
+        "high_4h": "$STRK: максимум 0.04174 USDT за четыре часа.",
+        "low_24h": "$STRK: минимум 0.02755 USDT за двадцать четыре часа.",
+        "high_24h": "$STRK: максимум 0.04174 USDT за двадцать четыре часа.",
+        "last_close": "$STRK: последнее закрытие 0.04153 USDT."
       },
-      "observed_at": "2026-12-05T13:20:00+00:00",
-      "score": 67.40289253324974,
+      "observed_at": "2026-12-05T13:40:00+00:00",
+      "score": 67.08431170548343,
       "source_url": "",
       "source_text": "",
-      "event_key": "reversal:ALGO:down:2026-12-05-13",
-      "chart_symbol": "ALGOUSDT",
+      "event_key": "reversal:STRK:up:2026-12-05-13",
+      "chart_symbol": "STRKUSDT",
       "range_level": null
     },
     {
-      "id": "17e715d0bfc92042",
+      "id": "7f1ad333f8d6199d",
       "kind": "relative_strength",
       "symbols": [
         "ETH",
@@ -65,19 +39,19 @@
       ],
       "headline": "Сравнение Ethereum и Bitcoin за одинаковый час",
       "facts": {
-        "f1": "$ETH: изменение за час -6.20%.",
-        "f2": "$BTC: изменение за час -2.86%.",
-        "f3": "Доходность $ETH за час ниже доходности $BTC на 3.34 процентного пункта.",
+        "f1": "$ETH: изменение за час -3.78%.",
+        "f2": "$BTC: изменение за час -1.31%.",
+        "f3": "Доходность $ETH за час ниже доходности $BTC на 2.47 процентного пункта.",
         "low_1h": "$ETH: минимум 1243.2 USDT за час.",
-        "high_1h": "$ETH: максимум 1360.9 USDT за час.",
+        "high_1h": "$ETH: максимум 1336.5 USDT за час.",
         "low_4h": "$ETH: минимум 1243.2 USDT за четыре часа.",
         "high_4h": "$ETH: максимум 1424.1 USDT за четыре часа.",
         "low_24h": "$ETH: минимум 1243.2 USDT за двадцать четыре часа.",
         "high_24h": "$ETH: максимум 1597.87 USDT за двадцать четыре часа.",
-        "last_close": "$ETH: последнее закрытие 1272.1 USDT."
+        "last_close": "$ETH: последнее закрытие 1283.41 USDT."
       },
-      "observed_at": "2026-12-05T13:20:00+00:00",
-      "score": 65,
+      "observed_at": "2026-12-05T13:40:00+00:00",
+      "score": 64.81590144569616,
       "source_url": "",
       "source_text": "",
       "event_key": "relative_strength:ETH,BTC:btc_leads:2026-12-05-13",
@@ -85,25 +59,134 @@
       "range_level": null
     },
     {
-      "id": "9674c5806010febf",
+      "id": "86fe0cf630346ceb",
+      "kind": "reversal",
+      "symbols": [
+        "MARSCOIN"
+      ],
+      "headline": "Отскок полностью перекрыл падение предыдущего часа.",
+      "facts": {
+        "f1": "$MARSCOIN: изменение за час +4.38%.",
+        "f2": "$MARSCOIN: за предшествующий час изменение составляло -1.79%.",
+        "f3": "$MARSCOIN: изменение за два часа +2.51%.",
+        "f4": "Отскок полностью перекрыл падение предыдущего часа.",
+        "low_1h": "$MARSCOIN: минимум 0.0268 USDT за час.",
+        "high_1h": "$MARSCOIN: максимум 0.0288 USDT за час.",
+        "low_4h": "$MARSCOIN: минимум 0.0266 USDT за четыре часа.",
+        "high_4h": "$MARSCOIN: максимум 0.029 USDT за четыре часа.",
+        "low_24h": "$MARSCOIN: минимум 0.0237 USDT за двадцать четыре часа.",
+        "high_24h": "$MARSCOIN: максимум 0.0381 USDT за двадцать четыре часа.",
+        "last_close": "$MARSCOIN: последнее закрытие 0.0286 USDT."
+      },
+      "observed_at": "2026-12-05T13:40:00+00:00",
+      "score": 64.09052391691029,
+      "source_url": "",
+      "source_text": "",
+      "event_key": "reversal:MARSCOIN:up:2026-12-05-13",
+      "chart_symbol": "MARSCOINUSDT",
+      "range_level": null
+    },
+    {
+      "id": "688112903dc47884",
+      "kind": "range_break",
+      "symbols": [
+        "STRK"
+      ],
+      "headline": "Закрытие за пределами предыдущего суточного диапазона",
+      "facts": {
+        "f1": "$STRK: изменение за час +4.77%.",
+        "f2": "$STRK: последняя пятиминутная свеча закрылась выше максимума предыдущих двадцати четырёх часов (0.04091 USDT).",
+        "f3": "$STRK: цена закрытия пятиминутной свечи 0.04153 USDT.",
+        "low_1h": "$STRK: минимум 0.03775 USDT за час.",
+        "high_1h": "$STRK: максимум 0.04174 USDT за час.",
+        "low_4h": "$STRK: минимум 0.03775 USDT за четыре часа.",
+        "high_4h": "$STRK: максимум 0.04174 USDT за четыре часа.",
+        "low_24h": "$STRK: минимум 0.02755 USDT за двадцать четыре часа.",
+        "high_24h": "$STRK: максимум 0.04174 USDT за двадцать четыре часа.",
+        "last_close": "$STRK: последнее закрытие 0.04153 USDT."
+      },
+      "observed_at": "2026-12-05T13:40:00+00:00",
+      "score": 63.87473086716004,
+      "source_url": "",
+      "source_text": "",
+      "event_key": "range_break:STRK:up:2026-12-05-13",
+      "chart_symbol": "STRKUSDT",
+      "range_level": 0.04091
+    },
+    {
+      "id": "9ee76b5b0c3fdff3",
+      "kind": "mover",
+      "symbols": [
+        "ETH"
+      ],
+      "headline": "Движение цены в контексте последних часов",
+      "facts": {
+        "f1": "$ETH: изменение за час -3.78%.",
+        "f2": "$ETH: изменение за четыре часа -7.81%.",
+        "low_1h": "$ETH: минимум 1243.2 USDT за час.",
+        "high_1h": "$ETH: максимум 1336.5 USDT за час.",
+        "low_4h": "$ETH: минимум 1243.2 USDT за четыре часа.",
+        "high_4h": "$ETH: максимум 1424.1 USDT за четыре часа.",
+        "low_24h": "$ETH: минимум 1243.2 USDT за двадцать четыре часа.",
+        "high_24h": "$ETH: максимум 1597.87 USDT за двадцать четыре часа.",
+        "last_close": "$ETH: последнее закрытие 1283.41 USDT."
+      },
+      "observed_at": "2026-12-05T13:40:00+00:00",
+      "score": 61.50537603791514,
+      "source_url": "",
+      "source_text": "",
+      "event_key": "mover:ETH:down:2026-12-05-13",
+      "chart_symbol": "ETHUSDT",
+      "range_level": null
+    },
+    {
+      "id": "53f33bb1fd51aa48",
+      "kind": "reversal",
+      "symbols": [
+        "HBAR"
+      ],
+      "headline": "Отскок вернул только часть падения предыдущего часа.",
+      "facts": {
+        "f1": "$HBAR: изменение за час +0.69%.",
+        "f2": "$HBAR: за предшествующий час изменение составляло -1.57%.",
+        "f3": "$HBAR: изменение за два часа -0.88%.",
+        "f4": "Отскок вернул только часть падения предыдущего часа.",
+        "low_1h": "$HBAR: минимум 0.04185 USDT за час.",
+        "high_1h": "$HBAR: максимум 0.04412 USDT за час.",
+        "low_4h": "$HBAR: минимум 0.04185 USDT за четыре часа.",
+        "high_4h": "$HBAR: максимум 0.04513 USDT за четыре часа.",
+        "low_24h": "$HBAR: минимум 0.03958 USDT за двадцать четыре часа.",
+        "high_24h": "$HBAR: максимум 0.04871 USDT за двадцать четыре часа.",
+        "last_close": "$HBAR: последнее закрытие 0.04368 USDT."
+      },
+      "observed_at": "2026-12-05T13:40:00+00:00",
+      "score": 54.29747164990126,
+      "source_url": "",
+      "source_text": "",
+      "event_key": "reversal:HBAR:up:2026-12-05-13",
+      "chart_symbol": "HBARUSDT",
+      "range_level": null
+    },
+    {
+      "id": "cf397213998e492a",
       "kind": "mover",
       "symbols": [
         "SOL"
       ],
       "headline": "Движение цены в контексте последних часов",
       "facts": {
-        "f1": "$SOL: изменение за час -3.71%.",
-        "f2": "$SOL: изменение за четыре часа -6.02%.",
+        "f1": "$SOL: изменение за час -2.27%.",
+        "f2": "$SOL: изменение за четыре часа -4.90%.",
         "low_1h": "$SOL: минимум 53.02 USDT за час.",
-        "high_1h": "$SOL: максимум 55.95 USDT за час.",
+        "high_1h": "$SOL: максимум 55.63 USDT за час.",
         "low_4h": "$SOL: минимум 53.02 USDT за четыре часа.",
         "high_4h": "$SOL: максимум 57.71 USDT за четыре часа.",
         "low_24h": "$SOL: минимум 52 USDT за двадцать четыре часа.",
         "high_24h": "$SOL: максимум 66.71 USDT за двадцать четыре часа.",
-        "last_close": "$SOL: последнее закрытие 53.66 USDT."
+        "last_close": "$SOL: последнее закрытие 54.2 USDT."
       },
-      "observed_at": "2026-12-05T13:20:00+00:00",
-      "score": 59.663984387563566,
+      "observed_at": "2026-12-05T13:40:00+00:00",
+      "score": 53.88180182726049,
       "source_url": "",
       "source_text": "",
       "event_key": "mover:SOL:down:2026-12-05-13",
@@ -111,79 +194,51 @@
       "range_level": null
     },
     {
-      "id": "77bc3c4d6d69570c",
-      "kind": "market_map",
-      "symbols": [
-        "BTC",
-        "ETH"
-      ],
-      "headline": "Рынок целиком: лидеры и ширина движения",
-      "facts": {
-        "f1": "$BTC: изменение за час -2.86%.",
-        "f2": "$ETH: изменение за час -6.20%.",
-        "f3": "За час среди 40 ликвидных пар Binance выросли 3, снизились 36, без изменения 1.",
-        "low_1h": "$BTC: минимум 40832.87 USDT за час.",
-        "high_1h": "$BTC: максимум 42872 USDT за час.",
-        "low_4h": "$BTC: минимум 40832.87 USDT за четыре часа.",
-        "high_4h": "$BTC: максимум 44945.12 USDT за четыре часа.",
-        "low_24h": "$BTC: минимум 40832.87 USDT за двадцать четыре часа.",
-        "high_24h": "$BTC: максимум 52762.34 USDT за двадцать четыре часа.",
-        "last_close": "$BTC: последнее закрытие 41463.72 USDT."
-      },
-      "observed_at": "2026-12-05T13:20:00+00:00",
-      "score": 59.30811749549782,
-      "source_url": "",
-      "source_text": "",
-      "event_key": "market_map:BTC,ETH:broad_down:2026-12-05-13",
-      "chart_symbol": "BTCUSDT",
-      "range_level": null
-    },
-    {
-      "id": "564c65271ee769f2",
+      "id": "4303d720b4aa38b9",
       "kind": "mover",
       "symbols": [
-        "BTC"
+        "STRK"
       ],
       "headline": "Движение цены в контексте последних часов",
       "facts": {
-        "f1": "$BTC: изменение за час -2.86%.",
-        "f2": "$BTC: изменение за четыре часа -7.43%.",
-        "low_1h": "$BTC: минимум 40832.87 USDT за час.",
-        "high_1h": "$BTC: максимум 42872 USDT за час.",
-        "low_4h": "$BTC: минимум 40832.87 USDT за четыре часа.",
-        "high_4h": "$BTC: максимум 44945.12 USDT за четыре часа.",
-        "low_24h": "$BTC: минимум 40832.87 USDT за двадцать четыре часа.",
-        "high_24h": "$BTC: максимум 52762.34 USDT за двадцать четыре часа.",
-        "last_close": "$BTC: последнее закрытие 41463.72 USDT."
+        "f1": "$STRK: изменение за час +4.77%.",
+        "f2": "$STRK: изменение за четыре часа +3.88%.",
+        "low_1h": "$STRK: минимум 0.03775 USDT за час.",
+        "high_1h": "$STRK: максимум 0.04174 USDT за час.",
+        "low_4h": "$STRK: минимум 0.03775 USDT за четыре часа.",
+        "high_4h": "$STRK: максимум 0.04174 USDT за четыре часа.",
+        "low_24h": "$STRK: минимум 0.02755 USDT за двадцать четыре часа.",
+        "high_24h": "$STRK: максимум 0.04174 USDT за двадцать четыре часа.",
+        "last_close": "$STRK: последнее закрытие 0.04153 USDT."
       },
-      "observed_at": "2026-12-05T13:20:00+00:00",
-      "score": 59.11522490725408,
+      "observed_at": "2026-12-05T13:40:00+00:00",
+      "score": 53.85222290629069,
       "source_url": "",
       "source_text": "",
-      "event_key": "mover:BTC:down:2026-12-05-13",
-      "chart_symbol": "BTCUSDT",
+      "event_key": "mover:STRK:up:2026-12-05-13",
+      "chart_symbol": "STRKUSDT",
       "range_level": null
     },
     {
-      "id": "9d38e412e6834420",
+      "id": "e8d0847f118c91da",
       "kind": "mover",
       "symbols": [
         "BNB"
       ],
       "headline": "Движение цены в контексте последних часов",
       "facts": {
-        "f1": "$BNB: изменение за час -3.82%.",
-        "f2": "$BNB: изменение за четыре часа -6.98%.",
+        "f1": "$BNB: изменение за час -2.43%.",
+        "f2": "$BNB: изменение за четыре часа -5.91%.",
         "low_1h": "$BNB: минимум 403.96 USDT за час.",
-        "high_1h": "$BNB: максимум 428.73 USDT за час.",
+        "high_1h": "$BNB: максимум 425.68 USDT за час.",
         "low_4h": "$BNB: минимум 403.96 USDT за четыре часа.",
         "high_4h": "$BNB: максимум 445.43 USDT за четыре часа.",
         "low_24h": "$BNB: минимум 398.65 USDT за двадцать четыре часа.",
-        "high_24h": "$BNB: максимум 512.5 USDT за двадцать четыре часа.",
-        "last_close": "$BNB: последнее закрытие 410.93 USDT."
+        "high_24h": "$BNB: максимум 512.11 USDT за двадцать четыре часа.",
+        "last_close": "$BNB: последнее закрытие 414.73 USDT."
       },
-      "observed_at": "2026-12-05T13:20:00+00:00",
-      "score": 58.908404062763076,
+      "observed_at": "2026-12-05T13:40:00+00:00",
+      "score": 53.373054355693675,
       "source_url": "",
       "source_text": "",
       "event_key": "mover:BNB:down:2026-12-05-13",
@@ -191,87 +246,59 @@
       "range_level": null
     },
     {
-      "id": "0cd859a6f37b0877",
+      "id": "1ee876cca2dbdbd0",
       "kind": "reversal",
       "symbols": [
-        "COMP"
-      ],
-      "headline": "Падение полностью перекрыло рост предыдущего часа.",
-      "facts": {
-        "f1": "$COMP: изменение за час -2.31%.",
-        "f2": "$COMP: за предшествующий час изменение составляло +0.98%.",
-        "f3": "$COMP: изменение за два часа -1.35%.",
-        "f4": "Падение полностью перекрыло рост предыдущего часа.",
-        "low_1h": "$COMP: минимум 12.83 USDT за час.",
-        "high_1h": "$COMP: максимум 13.5 USDT за час.",
-        "low_4h": "$COMP: минимум 12.83 USDT за четыре часа.",
-        "high_4h": "$COMP: максимум 13.74 USDT за четыре часа.",
-        "low_24h": "$COMP: минимум 8.92 USDT за двадцать четыре часа.",
-        "high_24h": "$COMP: максимум 17.77 USDT за двадцать четыре часа.",
-        "last_close": "$COMP: последнее закрытие 13.11 USDT."
-      },
-      "observed_at": "2026-12-05T13:20:00+00:00",
-      "score": 58.553998280926685,
-      "source_url": "",
-      "source_text": "",
-      "event_key": "reversal:COMP:down:2026-12-05-13",
-      "chart_symbol": "COMPUSDT",
-      "range_level": null
-    },
-    {
-      "id": "bf92860bb3ed80b5",
-      "kind": "reversal",
-      "symbols": [
-        "STRK"
-      ],
-      "headline": "Падение забрало только часть роста предыдущего часа.",
-      "facts": {
-        "f1": "$STRK: изменение за час -1.86%.",
-        "f2": "$STRK: за предшествующий час изменение составляло +2.29%.",
-        "f3": "$STRK: изменение за два часа +0.39%.",
-        "f4": "Падение забрало только часть роста предыдущего часа.",
-        "low_1h": "$STRK: минимум 0.03775 USDT за час.",
-        "high_1h": "$STRK: максимум 0.04013 USDT за час.",
-        "low_4h": "$STRK: минимум 0.03775 USDT за четыре часа.",
-        "high_4h": "$STRK: максимум 0.04054 USDT за четыре часа.",
-        "low_24h": "$STRK: минимум 0.02755 USDT за двадцать четыре часа.",
-        "high_24h": "$STRK: максимум 0.04066 USDT за двадцать четыре часа.",
-        "last_close": "$STRK: последнее закрытие 0.039 USDT."
-      },
-      "observed_at": "2026-12-05T13:20:00+00:00",
-      "score": 58.33170344869388,
-      "source_url": "",
-      "source_text": "",
-      "event_key": "reversal:STRK:down:2026-12-05-13",
-      "chart_symbol": "STRKUSDT",
-      "range_level": null
-    },
-    {
-      "id": "6cecb650ecda78c7",
-      "kind": "reversal",
-      "symbols": [
-        "MARSCOIN"
+        "牛来"
       ],
       "headline": "Отскок вернул только часть падения предыдущего часа.",
       "facts": {
-        "f1": "$MARSCOIN: изменение за час +1.84%.",
-        "f2": "$MARSCOIN: за предшествующий час изменение составляло -2.86%.",
-        "f3": "$MARSCOIN: изменение за два часа -1.07%.",
+        "f1": "$牛来: изменение за час +0.90%.",
+        "f2": "$牛来: за предшествующий час изменение составляло -2.65%.",
+        "f3": "$牛来: изменение за два часа -1.78%.",
         "f4": "Отскок вернул только часть падения предыдущего часа.",
-        "low_1h": "$MARSCOIN: минимум 0.0266 USDT за час.",
-        "high_1h": "$MARSCOIN: максимум 0.0287 USDT за час.",
-        "low_4h": "$MARSCOIN: минимум 0.0266 USDT за четыре часа.",
-        "high_4h": "$MARSCOIN: максимум 0.029 USDT за четыре часа.",
-        "low_24h": "$MARSCOIN: минимум 0.0237 USDT за двадцать четыре часа.",
-        "high_24h": "$MARSCOIN: максимум 0.0384 USDT за двадцать четыре часа.",
-        "last_close": "$MARSCOIN: последнее закрытие 0.0277 USDT."
+        "low_1h": "$牛来: минимум 0.02749 USDT за час.",
+        "high_1h": "$牛来: максимум 0.0295 USDT за час.",
+        "low_4h": "$牛来: минимум 0.02749 USDT за четыре часа.",
+        "high_4h": "$牛来: максимум 0.03072 USDT за четыре часа.",
+        "low_24h": "$牛来: минимум 0.02559 USDT за двадцать четыре часа.",
+        "high_24h": "$牛来: максимум 0.03912 USDT за двадцать четыре часа.",
+        "last_close": "$牛来: последнее закрытие 0.02925 USDT."
       },
-      "observed_at": "2026-12-05T13:20:00+00:00",
-      "score": 56.460574241775774,
+      "observed_at": "2026-12-05T13:40:00+00:00",
+      "score": 53.35587701152844,
       "source_url": "",
       "source_text": "",
-      "event_key": "reversal:MARSCOIN:up:2026-12-05-13",
-      "chart_symbol": "MARSCOINUSDT",
+      "event_key": "reversal:牛来:up:2026-12-05-13",
+      "chart_symbol": "牛来USDT",
+      "range_level": null
+    },
+    {
+      "id": "7c77e96b838d8669",
+      "kind": "market_map",
+      "symbols": [
+        "BTC",
+        "ETH"
+      ],
+      "headline": "Рынок целиком: лидеры и ширина движения",
+      "facts": {
+        "f1": "$BTC: изменение за час -1.31%.",
+        "f2": "$ETH: изменение за час -3.78%.",
+        "f3": "За час среди 40 ликвидных пар Binance выросли 7, снизились 31, без изменения 2.",
+        "low_1h": "$BTC: минимум 40832.87 USDT за час.",
+        "high_1h": "$BTC: максимум 42648.06 USDT за час.",
+        "low_4h": "$BTC: минимум 40832.87 USDT за четыре часа.",
+        "high_4h": "$BTC: максимум 44945.12 USDT за четыре часа.",
+        "low_24h": "$BTC: минимум 40832.87 USDT за двадцать четыре часа.",
+        "high_24h": "$BTC: максимум 52634.39 USDT за двадцать четыре часа.",
+        "last_close": "$BTC: последнее закрытие 41967.25 USDT."
+      },
+      "observed_at": "2026-12-05T13:40:00+00:00",
+      "score": 51.54305408840056,
+      "source_url": "",
+      "source_text": "",
+      "event_key": "market_map:BTC,ETH:broad_down:2026-12-05-13",
+      "chart_symbol": "BTCUSDT",
       "range_level": null
     },
     {
@@ -283,7 +310,7 @@
       "headline": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
       "facts": {},
       "observed_at": "2026-12-05T07:46:00+00:00",
-      "score": 61.41671996805555,
+      "score": 61.08174939388889,
       "source_url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report",
       "source_text": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report The company borrowed $450 million through two loans to help retire its outstanding",
       "event_key": "news:2796ee4a15965d38",
@@ -299,26 +326,10 @@
       "headline": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
       "facts": {},
       "observed_at": "2026-12-05T02:11:09+00:00",
-      "score": 55.83587042916667,
+      "score": 55.50090541555556,
       "source_url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
       "source_text": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed The Fear & Greed index hit an 8 — extreme fear — as vague",
       "event_key": "news:47917069d28d93b3",
-      "chart_symbol": "",
-      "range_level": null
-    },
-    {
-      "id": "e3b985aae093bac5",
-      "kind": "news",
-      "symbols": [
-        "BTC"
-      ],
-      "headline": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
-      "facts": {},
-      "observed_at": "2026-12-05T01:33:03+00:00",
-      "score": 55.20087042916666,
-      "source_url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
-      "source_text": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says The crypto asset manager says its institutional borrowers have all been",
-      "event_key": "news:e3b985aae093bac5",
       "chart_symbol": "",
       "range_level": null
     },
@@ -351,6 +362,22 @@
       "source_url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses",
       "source_text": "Bitcoin exchange inflows reach highest level since FTX collapse Bitcoin fell below $50,000 as exchange inflows surged and investors recorded $4 billion in losses amid",
       "event_key": "news:133592fd20012970",
+      "chart_symbol": "",
+      "range_level": null
+    },
+    {
+      "id": "7854b926f23b6775",
+      "kind": "news",
+      "symbols": [
+        "BTC"
+      ],
+      "headline": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
+      "facts": {},
+      "observed_at": "2026-12-04T20:06:06+00:00",
+      "score": 55,
+      "source_url": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
+      "source_text": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes ARK Invest increased its exposure to Coinbase, Circle, and Bitcoin as",
+      "event_key": "news:7854b926f23b6775",
       "chart_symbol": "",
       "range_level": null
     }
