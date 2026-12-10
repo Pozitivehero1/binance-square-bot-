@@ -1,85 +1,112 @@
 {
   "schema": 1,
-  "created_at": "2026-12-10T20:21:05.008255+00:00",
+  "created_at": "2026-12-10T20:41:09.863418+00:00",
   "stories": [
     {
-      "id": "06bb7e9342d542f1",
+      "id": "6459e8d76b5b4f3f",
+      "kind": "range_return",
+      "symbols": [
+        "ENA"
+      ],
+      "headline": "Цена закрылась обратно внутри суточного диапазона",
+      "facts": {
+        "f1": "$ENA: предыдущая пятиминутная свеча закрылась ниже минимума суточного диапазона (0.0968 USDT), на 0.0965 USDT.",
+        "f2": "$ENA: последняя пятиминутная свеча закрылась внутри того же диапазона, на 0.097 USDT.",
+        "f3": "$ENA: изменение за час -0.41%.",
+        "low_1h": "$ENA: минимум 0.0964 USDT за час.",
+        "high_1h": "$ENA: максимум 0.0978 USDT за час.",
+        "low_4h": "$ENA: минимум 0.0964 USDT за четыре часа.",
+        "high_4h": "$ENA: максимум 0.0983 USDT за четыре часа.",
+        "low_24h": "$ENA: минимум 0.0964 USDT за двадцать четыре часа.",
+        "high_24h": "$ENA: максимум 0.1022 USDT за двадцать четыре часа.",
+        "last_close": "$ENA: последнее закрытие 0.097 USDT."
+      },
+      "observed_at": "2026-12-10T20:40:00+00:00",
+      "score": 61.40716742118692,
+      "source_url": "",
+      "source_text": "",
+      "event_key": "range_return:ENA:from_below:2026-12-10-20",
+      "chart_symbol": "ENAUSDT",
+      "range_level": 0.0968
+    },
+    {
+      "id": "cda63d47977f2d5e",
       "kind": "reversal",
       "symbols": [
-        "SHELL"
+        "APE"
       ],
       "headline": "Отскок полностью перекрыл падение предыдущего часа.",
       "facts": {
-        "f1": "$SHELL: изменение за час +11.65%.",
-        "f2": "$SHELL: за предшествующий час изменение составляло -4.75%.",
-        "f3": "$SHELL: изменение за два часа +6.35%.",
+        "f1": "$APE: изменение за час +3.56%.",
+        "f2": "$APE: за предшествующий час изменение составляло -0.79%.",
+        "f3": "$APE: изменение за два часа +2.75%.",
         "f4": "Отскок полностью перекрыл падение предыдущего часа.",
-        "low_1h": "$SHELL: минимум 0.0317 USDT за час.",
-        "high_1h": "$SHELL: максимум 0.03745 USDT за час.",
-        "low_4h": "$SHELL: минимум 0.0317 USDT за четыре часа.",
-        "high_4h": "$SHELL: максимум 0.03745 USDT за четыре часа.",
-        "low_24h": "$SHELL: минимум 0.0237 USDT за двадцать четыре часа.",
-        "high_24h": "$SHELL: максимум 0.03745 USDT за двадцать четыре часа.",
-        "last_close": "$SHELL: последнее закрытие 0.03603 USDT."
+        "low_1h": "$APE: минимум 0.0502 USDT за час.",
+        "high_1h": "$APE: максимум 0.0526 USDT за час.",
+        "low_4h": "$APE: минимум 0.0499 USDT за четыре часа.",
+        "high_4h": "$APE: максимум 0.0547 USDT за четыре часа.",
+        "low_24h": "$APE: минимум 0.0454 USDT за двадцать четыре часа.",
+        "high_24h": "$APE: максимум 0.0562 USDT за двадцать четыре часа.",
+        "last_close": "$APE: последнее закрытие 0.0523 USDT."
       },
-      "observed_at": "2026-12-10T20:20:00+00:00",
-      "score": 66.1656945955687,
+      "observed_at": "2026-12-10T20:40:00+00:00",
+      "score": 61.38341031837871,
       "source_url": "",
       "source_text": "",
-      "event_key": "reversal:SHELL:up:2026-12-10-20",
-      "chart_symbol": "SHELLUSDT",
+      "event_key": "reversal:APE:up:2026-12-10-20",
+      "chart_symbol": "APEUSDT",
       "range_level": null
     },
     {
-      "id": "5fd7c90557222d3c",
+      "id": "c9c6ae80629bdd97",
       "kind": "reversal",
       "symbols": [
-        "CKB"
+        "INIT"
       ],
-      "headline": "Падение полностью перекрыло рост предыдущего часа.",
+      "headline": "Отскок полностью перекрыл падение предыдущего часа.",
       "facts": {
-        "f1": "$CKB: изменение за час -4.19%.",
-        "f2": "$CKB: за предшествующий час изменение составляло +4.10%.",
-        "f3": "$CKB: изменение за два часа -0.26%.",
-        "f4": "Падение полностью перекрыло рост предыдущего часа.",
-        "low_1h": "$CKB: минимум 0.001507 USDT за час.",
-        "high_1h": "$CKB: максимум 0.00161 USDT за час.",
-        "low_4h": "$CKB: минимум 0.001426 USDT за четыре часа.",
-        "high_4h": "$CKB: максимум 0.001629 USDT за четыре часа.",
-        "low_24h": "$CKB: минимум 0.001255 USDT за двадцать четыре часа.",
-        "high_24h": "$CKB: максимум 0.001629 USDT за двадцать четыре часа.",
-        "last_close": "$CKB: последнее закрытие 0.001508 USDT."
+        "f1": "$INIT: изменение за час +2.32%.",
+        "f2": "$INIT: за предшествующий час изменение составляло -0.94%.",
+        "f3": "$INIT: изменение за два часа +1.36%.",
+        "f4": "Отскок полностью перекрыл падение предыдущего часа.",
+        "low_1h": "$INIT: минимум 0.13746 USDT за час.",
+        "high_1h": "$INIT: максимум 0.14498 USDT за час.",
+        "low_4h": "$INIT: минимум 0.13746 USDT за четыре часа.",
+        "high_4h": "$INIT: максимум 0.14794 USDT за четыре часа.",
+        "low_24h": "$INIT: минимум 0.11045 USDT за двадцать четыре часа.",
+        "high_24h": "$INIT: максимум 0.158 USDT за двадцать четыре часа.",
+        "last_close": "$INIT: последнее закрытие 0.14265 USDT."
       },
-      "observed_at": "2026-12-10T20:20:00+00:00",
-      "score": 63.32712735776934,
+      "observed_at": "2026-12-10T20:40:00+00:00",
+      "score": 57.82770580559793,
       "source_url": "",
       "source_text": "",
-      "event_key": "reversal:CKB:down:2026-12-10-20",
-      "chart_symbol": "CKBUSDT",
+      "event_key": "reversal:INIT:up:2026-12-10-20",
+      "chart_symbol": "INITUSDT",
       "range_level": null
     },
     {
-      "id": "52e66913dd761e10",
+      "id": "fbb24275be4f7fec",
       "kind": "reversal",
       "symbols": [
         "UMA"
       ],
       "headline": "Цена вернулась к отметке двухчасовой давности.",
       "facts": {
-        "f1": "$UMA: изменение за час -4.10%.",
-        "f2": "$UMA: за предшествующий час изменение составляло +4.28%.",
+        "f1": "$UMA: изменение за час -2.26%.",
+        "f2": "$UMA: за предшествующий час изменение составляло +2.31%.",
         "f3": "$UMA: изменение за два часа +0.00%.",
         "f4": "Цена вернулась к отметке двухчасовой давности.",
-        "low_1h": "$UMA: минимум 0.257 USDT за час.",
+        "low_1h": "$UMA: минимум 0.256 USDT за час.",
         "high_1h": "$UMA: максимум 0.273 USDT за час.",
         "low_4h": "$UMA: минимум 0.254 USDT за четыре часа.",
         "high_4h": "$UMA: максимум 0.3 USDT за четыре часа.",
-        "low_24h": "$UMA: минимум 0.188 USDT за двадцать четыре часа.",
+        "low_24h": "$UMA: минимум 0.189 USDT за двадцать четыре часа.",
         "high_24h": "$UMA: максимум 0.337 USDT за двадцать четыре часа.",
-        "last_close": "$UMA: последнее закрытие 0.257 USDT."
+        "last_close": "$UMA: последнее закрытие 0.26 USDT."
       },
-      "observed_at": "2026-12-10T20:20:00+00:00",
-      "score": 63.23383909548673,
+      "observed_at": "2026-12-10T20:40:00+00:00",
+      "score": 57.69100815804613,
       "source_url": "",
       "source_text": "",
       "event_key": "reversal:UMA:down:2026-12-10-20",
@@ -87,53 +114,80 @@
       "range_level": null
     },
     {
-      "id": "557d7a64fb54b57a",
+      "id": "bc67e80047bbfb29",
       "kind": "reversal",
       "symbols": [
-        "XPL"
+        "NEAR"
       ],
       "headline": "Падение полностью перекрыло рост предыдущего часа.",
       "facts": {
-        "f1": "$XPL: изменение за час -3.93%.",
-        "f2": "$XPL: за предшествующий час изменение составляло +2.17%.",
-        "f3": "$XPL: изменение за два часа -1.85%.",
+        "f1": "$NEAR: изменение за час -0.96%.",
+        "f2": "$NEAR: за предшествующий час изменение составляло +0.75%.",
+        "f3": "$NEAR: изменение за два часа -0.22%.",
         "f4": "Падение полностью перекрыло рост предыдущего часа.",
-        "low_1h": "$XPL: минимум 0.02422 USDT за час.",
-        "high_1h": "$XPL: максимум 0.02572 USDT за час.",
-        "low_4h": "$XPL: минимум 0.02324 USDT за четыре часа.",
-        "high_4h": "$XPL: максимум 0.02611 USDT за четыре часа.",
-        "low_24h": "$XPL: минимум 0.02324 USDT за двадцать четыре часа.",
-        "high_24h": "$XPL: максимум 0.02611 USDT за двадцать четыре часа.",
-        "last_close": "$XPL: последнее закрытие 0.02447 USDT."
+        "low_1h": "$NEAR: минимум 2.664 USDT за час.",
+        "high_1h": "$NEAR: максимум 2.707 USDT за час.",
+        "low_4h": "$NEAR: минимум 2.664 USDT за четыре часа.",
+        "high_4h": "$NEAR: максимум 2.715 USDT за четыре часа.",
+        "low_24h": "$NEAR: минимум 2.664 USDT за двадцать четыре часа.",
+        "high_24h": "$NEAR: максимум 2.838 USDT за двадцать четыре часа.",
+        "last_close": "$NEAR: последнее закрытие 2.674 USDT."
       },
-      "observed_at": "2026-12-10T20:20:00+00:00",
-      "score": 62.58678742076454,
+      "observed_at": "2026-12-10T20:40:00+00:00",
+      "score": 56.1698762383402,
       "source_url": "",
       "source_text": "",
-      "event_key": "reversal:XPL:down:2026-12-10-20",
-      "chart_symbol": "XPLUSDT",
+      "event_key": "reversal:NEAR:down:2026-12-10-20",
+      "chart_symbol": "NEARUSDT",
       "range_level": null
     },
     {
-      "id": "2f7b6231546e348a",
+      "id": "b5c162a1f3433c3d",
+      "kind": "range_return",
+      "symbols": [
+        "TAO"
+      ],
+      "headline": "Цена закрылась обратно внутри суточного диапазона",
+      "facts": {
+        "f1": "$TAO: предыдущая пятиминутная свеча закрылась ниже минимума суточного диапазона (146.3 USDT), на 146 USDT.",
+        "f2": "$TAO: последняя пятиминутная свеча закрылась внутри того же диапазона, на 146.3 USDT.",
+        "f3": "$TAO: изменение за час -0.75%.",
+        "low_1h": "$TAO: минимум 145.7 USDT за час.",
+        "high_1h": "$TAO: максимум 147.6 USDT за час.",
+        "low_4h": "$TAO: минимум 145.7 USDT за четыре часа.",
+        "high_4h": "$TAO: максимум 148.5 USDT за четыре часа.",
+        "low_24h": "$TAO: минимум 145.7 USDT за двадцать четыре часа.",
+        "high_24h": "$TAO: максимум 154 USDT за двадцать четыре часа.",
+        "last_close": "$TAO: последнее закрытие 146.3 USDT."
+      },
+      "observed_at": "2026-12-10T20:40:00+00:00",
+      "score": 52.43637328132837,
+      "source_url": "",
+      "source_text": "",
+      "event_key": "range_return:TAO:from_below:2026-12-10-20",
+      "chart_symbol": "TAOUSDT",
+      "range_level": 146.3
+    },
+    {
+      "id": "35ef8e03161b7aa9",
       "kind": "mover",
       "symbols": [
         "SHELL"
       ],
       "headline": "Движение цены в контексте последних часов",
       "facts": {
-        "f1": "$SHELL: изменение за час +11.65%.",
-        "f2": "$SHELL: изменение за четыре часа +6.57%.",
-        "low_1h": "$SHELL: минимум 0.0317 USDT за час.",
+        "f1": "$SHELL: изменение за час +4.41%.",
+        "f2": "$SHELL: изменение за четыре часа +4.62%.",
+        "low_1h": "$SHELL: минимум 0.03472 USDT за час.",
         "high_1h": "$SHELL: максимум 0.03745 USDT за час.",
         "low_4h": "$SHELL: минимум 0.0317 USDT за четыре часа.",
         "high_4h": "$SHELL: максимум 0.03745 USDT за четыре часа.",
-        "low_24h": "$SHELL: минимум 0.0237 USDT за двадцать четыре часа.",
+        "low_24h": "$SHELL: минимум 0.02375 USDT за двадцать четыре часа.",
         "high_24h": "$SHELL: максимум 0.03745 USDT за двадцать четыре часа.",
-        "last_close": "$SHELL: последнее закрытие 0.03603 USDT."
+        "last_close": "$SHELL: последнее закрытие 0.03667 USDT."
       },
-      "observed_at": "2026-12-10T20:20:00+00:00",
-      "score": 61.165694595568695,
+      "observed_at": "2026-12-10T20:40:00+00:00",
+      "score": 50.868641672101,
       "source_url": "",
       "source_text": "",
       "event_key": "mover:SHELL:up:2026-12-10-20",
@@ -141,85 +195,85 @@
       "range_level": null
     },
     {
-      "id": "6fd43c3d9b0ef432",
+      "id": "444eedb07daceeb2",
       "kind": "mover",
       "symbols": [
-        "CKB"
+        "APE"
       ],
       "headline": "Движение цены в контексте последних часов",
       "facts": {
-        "f1": "$CKB: изменение за час -4.19%.",
-        "f2": "$CKB: изменение за четыре часа +4.94%.",
-        "low_1h": "$CKB: минимум 0.001507 USDT за час.",
-        "high_1h": "$CKB: максимум 0.00161 USDT за час.",
-        "low_4h": "$CKB: минимум 0.001426 USDT за четыре часа.",
-        "high_4h": "$CKB: максимум 0.001629 USDT за четыре часа.",
-        "low_24h": "$CKB: минимум 0.001255 USDT за двадцать четыре часа.",
-        "high_24h": "$CKB: максимум 0.001629 USDT за двадцать четыре часа.",
-        "last_close": "$CKB: последнее закрытие 0.001508 USDT."
+        "f1": "$APE: изменение за час +3.56%.",
+        "f2": "$APE: изменение за четыре часа -2.61%.",
+        "low_1h": "$APE: минимум 0.0502 USDT за час.",
+        "high_1h": "$APE: максимум 0.0526 USDT за час.",
+        "low_4h": "$APE: минимум 0.0499 USDT за четыре часа.",
+        "high_4h": "$APE: максимум 0.0547 USDT за четыре часа.",
+        "low_24h": "$APE: минимум 0.0454 USDT за двадцать четыре часа.",
+        "high_24h": "$APE: максимум 0.0562 USDT за двадцать четыре часа.",
+        "last_close": "$APE: последнее закрытие 0.0523 USDT."
       },
-      "observed_at": "2026-12-10T20:20:00+00:00",
-      "score": 49.52026585840467,
+      "observed_at": "2026-12-10T20:40:00+00:00",
+      "score": 46.94776675402226,
       "source_url": "",
       "source_text": "",
-      "event_key": "mover:CKB:down:2026-12-10-20",
-      "chart_symbol": "CKBUSDT",
+      "event_key": "mover:APE:up:2026-12-10-20",
+      "chart_symbol": "APEUSDT",
       "range_level": null
     },
     {
-      "id": "a1154d2df95a8127",
+      "id": "5d6589ad7bddf5d4",
       "kind": "mover",
       "symbols": [
-        "UMA"
+        "BTC"
       ],
       "headline": "Движение цены в контексте последних часов",
       "facts": {
-        "f1": "$UMA: изменение за час -4.10%.",
-        "f2": "$UMA: изменение за четыре часа -1.91%.",
-        "low_1h": "$UMA: минимум 0.257 USDT за час.",
-        "high_1h": "$UMA: максимум 0.273 USDT за час.",
-        "low_4h": "$UMA: минимум 0.254 USDT за четыре часа.",
-        "high_4h": "$UMA: максимум 0.3 USDT за четыре часа.",
-        "low_24h": "$UMA: минимум 0.188 USDT за двадцать четыре часа.",
-        "high_24h": "$UMA: максимум 0.337 USDT за двадцать четыре часа.",
-        "last_close": "$UMA: последнее закрытие 0.257 USDT."
+        "f1": "$BTC: изменение за час +0.17%.",
+        "f2": "$BTC: изменение за четыре часа -0.18%.",
+        "low_1h": "$BTC: минимум 47345.73 USDT за час.",
+        "high_1h": "$BTC: максимум 47662.48 USDT за час.",
+        "low_4h": "$BTC: минимум 47335.47 USDT за четыре часа.",
+        "high_4h": "$BTC: максимум 47757 USDT за четыре часа.",
+        "low_24h": "$BTC: минимум 47182.44 USDT за двадцать четыре часа.",
+        "high_24h": "$BTC: максимум 50642.12 USDT за двадцать четыре часа.",
+        "last_close": "$BTC: последнее закрытие 47502.1 USDT."
       },
-      "observed_at": "2026-12-10T20:20:00+00:00",
-      "score": 49.338316707427026,
+      "observed_at": "2026-12-10T20:40:00+00:00",
+      "score": 46.28705858457492,
       "source_url": "",
       "source_text": "",
-      "event_key": "mover:UMA:down:2026-12-10-20",
-      "chart_symbol": "UMAUSDT",
+      "event_key": "mover:BTC:up:2026-12-10-20",
+      "chart_symbol": "BTCUSDT",
       "range_level": null
     },
     {
-      "id": "f60c496d18248587",
+      "id": "ef10118e447ebea0",
       "kind": "mover",
       "symbols": [
-        "XPL"
+        "STRK"
       ],
       "headline": "Движение цены в контексте последних часов",
       "facts": {
-        "f1": "$XPL: изменение за час -3.93%.",
-        "f2": "$XPL: изменение за четыре часа +2.60%.",
-        "low_1h": "$XPL: минимум 0.02422 USDT за час.",
-        "high_1h": "$XPL: максимум 0.02572 USDT за час.",
-        "low_4h": "$XPL: минимум 0.02324 USDT за четыре часа.",
-        "high_4h": "$XPL: максимум 0.02611 USDT за четыре часа.",
-        "low_24h": "$XPL: минимум 0.02324 USDT за двадцать четыре часа.",
-        "high_24h": "$XPL: максимум 0.02611 USDT за двадцать четыре часа.",
-        "last_close": "$XPL: последнее закрытие 0.02447 USDT."
+        "f1": "$STRK: изменение за час -2.94%.",
+        "f2": "$STRK: изменение за четыре часа -3.26%.",
+        "low_1h": "$STRK: минимум 0.04296 USDT за час.",
+        "high_1h": "$STRK: максимум 0.04493 USDT за час.",
+        "low_4h": "$STRK: минимум 0.04296 USDT за четыре часа.",
+        "high_4h": "$STRK: максимум 0.0479 USDT за четыре часа.",
+        "low_24h": "$STRK: минимум 0.0396 USDT за двадцать четыре часа.",
+        "high_24h": "$STRK: максимум 0.0479 USDT за двадцать четыре часа.",
+        "last_close": "$STRK: последнее закрытие 0.04327 USDT."
       },
-      "observed_at": "2026-12-10T20:20:00+00:00",
-      "score": 48.51297509253525,
+      "observed_at": "2026-12-10T20:40:00+00:00",
+      "score": 45.98600698533454,
       "source_url": "",
       "source_text": "",
-      "event_key": "mover:XPL:down:2026-12-10-20",
-      "chart_symbol": "XPLUSDT",
+      "event_key": "mover:STRK:down:2026-12-10-20",
+      "chart_symbol": "STRKUSDT",
       "range_level": null
     },
     {
-      "id": "7f2a9c3ef8bf8e5e",
+      "id": "173afaf900ad345b",
       "kind": "market_map",
       "symbols": [
         "BTC",
@@ -227,24 +281,78 @@
       ],
       "headline": "Рынок целиком: лидеры и ширина движения",
       "facts": {
-        "f1": "$BTC: изменение за час +0.24%.",
-        "f2": "$ETH: изменение за час +0.47%.",
-        "f3": "За час среди 40 ликвидных пар Binance выросли 24, снизились 14, без изменения 2.",
+        "f1": "$BTC: изменение за час +0.17%.",
+        "f2": "$ETH: изменение за час +0.16%.",
+        "f3": "За час среди 40 ликвидных пар Binance выросли 13, снизились 24, без изменения 3.",
         "low_1h": "$BTC: минимум 47345.73 USDT за час.",
         "high_1h": "$BTC: максимум 47662.48 USDT за час.",
         "low_4h": "$BTC: минимум 47335.47 USDT за четыре часа.",
         "high_4h": "$BTC: максимум 47757 USDT за четыре часа.",
         "low_24h": "$BTC: минимум 47182.44 USDT за двадцать четыре часа.",
         "high_24h": "$BTC: максимум 50642.12 USDT за двадцать четыре часа.",
-        "last_close": "$BTC: последнее закрытие 47566.73 USDT."
+        "last_close": "$BTC: последнее закрытие 47502.1 USDT."
       },
-      "observed_at": "2026-12-10T20:20:00+00:00",
-      "score": 46.224644371577874,
+      "observed_at": "2026-12-10T20:40:00+00:00",
+      "score": 45.83313863207535,
       "source_url": "",
       "source_text": "",
-      "event_key": "market_map:BTC,ETH:broad_up:2026-12-10-20",
+      "event_key": "market_map:BTC,ETH:broad_down:2026-12-10-20",
       "chart_symbol": "BTCUSDT",
       "range_level": null
+    },
+    {
+      "id": "143ba56c681ee7ff",
+      "kind": "range_break",
+      "symbols": [
+        "LTC"
+      ],
+      "headline": "Закрытие за пределами предыдущего суточного диапазона",
+      "facts": {
+        "f1": "$LTC: изменение за час +1.36%.",
+        "f2": "$LTC: последняя пятиминутная свеча закрылась выше максимума предыдущих двадцати четырёх часов (36.38 USDT).",
+        "f3": "$LTC: цена закрытия пятиминутной свечи 36.42 USDT.",
+        "low_1h": "$LTC: минимум 35.88 USDT за час.",
+        "high_1h": "$LTC: максимум 36.43 USDT за час.",
+        "low_4h": "$LTC: минимум 35.49 USDT за четыре часа.",
+        "high_4h": "$LTC: максимум 36.43 USDT за четыре часа.",
+        "low_24h": "$LTC: минимум 35.15 USDT за двадцать четыре часа.",
+        "high_24h": "$LTC: максимум 36.43 USDT за двадцать четыре часа.",
+        "last_close": "$LTC: последнее закрытие 36.42 USDT."
+      },
+      "observed_at": "2026-12-10T20:40:00+00:00",
+      "score": 40.474602171274576,
+      "source_url": "",
+      "source_text": "",
+      "event_key": "range_break:LTC:up:2026-12-10-20",
+      "chart_symbol": "LTCUSDT",
+      "range_level": 36.38
+    },
+    {
+      "id": "2a888d5fafe49009",
+      "kind": "range_return",
+      "symbols": [
+        "ADA"
+      ],
+      "headline": "Цена закрылась обратно внутри суточного диапазона",
+      "facts": {
+        "f1": "$ADA: предыдущая пятиминутная свеча закрылась ниже минимума суточного диапазона (0.127 USDT), на 0.1269 USDT.",
+        "f2": "$ADA: последняя пятиминутная свеча закрылась внутри того же диапазона, на 0.127 USDT.",
+        "f3": "$ADA: изменение за час -0.47%.",
+        "low_1h": "$ADA: минимум 0.1267 USDT за час.",
+        "high_1h": "$ADA: максимум 0.1281 USDT за час.",
+        "low_4h": "$ADA: минимум 0.1267 USDT за четыре часа.",
+        "high_4h": "$ADA: максимум 0.1289 USDT за четыре часа.",
+        "low_24h": "$ADA: минимум 0.1267 USDT за двадцать четыре часа.",
+        "high_24h": "$ADA: максимум 0.1315 USDT за двадцать четыре часа.",
+        "last_close": "$ADA: последнее закрытие 0.127 USDT."
+      },
+      "observed_at": "2026-12-10T20:40:00+00:00",
+      "score": 39.72112786839764,
+      "source_url": "",
+      "source_text": "",
+      "event_key": "range_return:ADA:from_below:2026-12-10-20",
+      "chart_symbol": "ADAUSDT",
+      "range_level": 0.127
     },
     {
       "id": "328103c7a29331d8",
@@ -255,7 +363,7 @@
       "headline": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
       "facts": {},
       "observed_at": "2026-12-10T19:01:26+00:00",
-      "score": 65.67373683305556,
+      "score": 65.33934362611112,
       "source_url": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots",
       "source_text": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but",
       "event_key": "news:328103c7a29331d8",
@@ -271,7 +379,7 @@
       "headline": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets",
       "facts": {},
       "observed_at": "2026-12-10T17:46:30+00:00",
-      "score": 64.42485875333334,
+      "score": 64.09045645638889,
       "source_url": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation",
       "source_text": "Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets Bitcoin, stocks, and other risk assets fell Thursday as November's inflation figures reinforced expectations",
       "event_key": "news:9efdcd500521ec14",
@@ -287,7 +395,7 @@
       "headline": "Bitcoin’s 2026 treasury bust leaves Strategy below NAV and rivals heading for the exit",
       "facts": {},
       "observed_at": "2026-12-10T17:02:39+00:00",
-      "score": 63.69399682444444,
+      "score": 63.35960759555556,
       "source_url": "https://www.coindesk.com/markets/2026/11/25/bitcoin-s-2026-treasury-bust-leaves-strategy-below-nav-and-rivals-heading-for-the-exit",
       "source_text": "Bitcoin’s 2026 treasury bust leaves Strategy below NAV and rivals heading for the exit Nakamoto shares have fallen more than 99% from their peak, several",
       "event_key": "news:a73f1f0448ec8711",
@@ -303,7 +411,7 @@
       "headline": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
       "facts": {},
       "observed_at": "2026-12-10T11:34:16+00:00",
-      "score": 58.220959055277774,
+      "score": 57.88656584833333,
       "source_url": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures",
       "source_text": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures Bitcoin faced renewed selling pressure near its realized price and risks a record",
       "event_key": "news:e5df103bcc6dfec8",
@@ -319,7 +427,7 @@
       "headline": "Optimism developer OP Labs lays off roughly half its workforce, engineer says",
       "facts": {},
       "observed_at": "2026-12-10T11:30:16+00:00",
-      "score": 58.15427460222222,
+      "score": 57.819885373333335,
       "source_url": "https://www.coindesk.com/business/2026/12/10/optimism-developer-op-labs-lays-off-roughly-half-its-workforce-engineer-says",
       "source_text": "Optimism developer OP Labs lays off roughly half its workforce, engineer says OP Labs laid off half its staff in its second round of cuts",
       "event_key": "news:8a2f5c4f8e05b008",
