@@ -7,6 +7,8 @@ on:
       - "squarebot/**"
       - "run_bot.py"
       - ".github/workflows/run.yml"
+  pull_request:
+    branches: [main]
   workflow_dispatch:
     inputs:
       dry_run:
@@ -22,6 +24,15 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  package-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest squarebot.bridge_test squarebot.drive_queue_test squarebot.drive_package_test
   publish:
     # Publication paused. Remove this condition to resume.
     if: ${{ false }}
@@ -178,7 +189,8 @@ jobs:
         if: (env.SQUARE_DRIVE_MODE == 'shadow' || env.SQUARE_DRIVE_MODE == 'live') && steps.drive-auth.outcome == 'success'
         env:
           SQUARE_DRIVE_TOKEN: ${{ steps.drive-auth.outputs.access_token }}
-          SQUARE_DRIVE_FOLDER_ID: ${{ vars.SQUARE_DRIVE_FOLDER_ID }}
+          SQUARE_DRIVE_PACKAGE_MODE: ${{ vars.SQUARE_DRIVE_PACKAGE_MODE || '0' }}
+          SQUARE_DRIVE_FOLDER_ID: ${{ vars.SQUARE_DRIVE_PACKAGE_MODE == '1' && '13lBKKkkEpywoXeZ2mdFBP7Zl69xzBcye' || vars.SQUARE_DRIVE_FOLDER_ID }}
         run: python -m squarebot.drive_queue "$RUNNER_TEMP/square-drive-draft.json"
       - name: Preview the Drive route without publishing
         continue-on-error: true
