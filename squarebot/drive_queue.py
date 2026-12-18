@@ -5,6 +5,9 @@ import argparse
 import logging
 import os
 import re
+import json
+import tempfile
+from .drive_package import assemble
 from pathlib import Path
 
 import requests
@@ -68,11 +71,67 @@ def retrieve(folder: str, token: str, output: Path, *, session=None) -> bool:
             session.close()
 
 
+def retrieve_package(folder, token, output, session):
+    auth = {"Authorization": f"Bearer {token}"}
+    def listing(parent):
+        page = None
+        while True:
+            params = {"q": f"'{parent}' in parents and trashed = false",
+                      "fields": "nextPageToken,files(id,name,mimeType)", "pageSize": 100}
+            if page:
+                params["pageToken"] = page
+            response = session.get(API, headers=auth, params=params, timeout=20)
+            response.raise_for_status()
+            data = response.json()
+            yield from data.get("files", [])
+            page = data.get("nextPageToken")
+            if not page:
+                break
+    for item in sorted(listing(folder), key=lambda x: x["name"], reverse=True):
+        if item.get("mimeType") != "application/vnd.google-apps.folder" or not ITEM_NAME.fullmatch(item["name"]):
+            continue
+        if not DRIVE_ID.fullmatch(item["id"]):
+            continue
+        children = list(listing(item["id"]))
+        names = ("post.txt", "cover.png", "metadata.json")
+        if any(sum(c["name"] == name for c in children) != 1 for name in names):
+            continue
+        with tempfile.TemporaryDirectory() as tmp:
+            package = Path(tmp) / item["name"]
+            package.mkdir()
+            for name in names:
+                child = next(c for c in children if c["name"] == name)
+                if not DRIVE_ID.fullmatch(child["id"]):
+                    raise ValueError("Invalid Drive ID")
+                with session.get(f"{API}/{child['id']}", headers=auth, params={"alt":"media"}, timeout=20, stream=True) as response:
+                    response.raise_for_status()
+                    raw = bytearray()
+                    for chunk in response.iter_content(chunk_size=65536):
+                        raw.extend(chunk)
+                        if len(raw) > LIMIT:
+                            raise ValueError("Package file exceeds limit")
+                (package / name).write_bytes(raw)
+            draft = assemble(package)
+            output.parent.mkdir(parents=True, exist_ok=True)
+            output.write_text(json.dumps(draft, ensure_ascii=False), encoding="utf-8")
+            return True
+    return False
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path)
     args = parser.parse_args()
     logging.basicConfig(level=logging.INFO)
+    if os.environ.get("SQUARE_DRIVE_PACKAGE_MODE") == "1":
+        args.output.unlink(missing_ok=True)
+        folder = os.environ.get("SQUARE_DRIVE_FOLDER_ID", "")
+        token = os.environ.get("SQUARE_DRIVE_TOKEN", "")
+        if not DRIVE_ID.fullmatch(folder) or not token:
+            raise ValueError("Missing Drive configuration")
+        with requests.Session() as session:
+            retrieve_package(folder, token, args.output, session)
+        return
     retrieve(os.environ.get("SQUARE_DRIVE_FOLDER_ID", ""),
              os.environ.get("SQUARE_DRIVE_TOKEN", ""), args.output)
 
