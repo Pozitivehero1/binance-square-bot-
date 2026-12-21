@@ -226,6 +226,8 @@ jobs:
       - name: Collect fresh facts for ChatGPT
         if: "!cancelled()"
         run: |
+          git -C bridge-data config user.name "github-actions[bot]"
+          git -C bridge-data config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git -C bridge-data pull --rebase origin square-bridge-data
           python -m squarebot.bridge collect bridge-data
           git -C bridge-data add bridge/market.json bridge/charts.json
