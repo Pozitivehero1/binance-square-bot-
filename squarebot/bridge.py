@@ -135,7 +135,7 @@ def format_plan(plan, story):
         return f"{name} последних {periods[window]}" if window != "1h" else f"{name} последнего часа"
 
     zone_text = "–".join(map(price, zone))
-    direction = "Лонг" if is_long else "Шорт"
+    direction = "LONG" if is_long else "SHORT"
     side = "выше" if is_long else "ниже"
     trigger_index = -1 if is_long else 0
     trigger = reference(entry[trigger_index])
@@ -147,7 +147,7 @@ def format_plan(plan, story):
         "и успешная повторная проверка.",
         *(f"TP{i} — {price(value)} USDT, {reference(key)}"
           for i, (value, key) in enumerate(zip(goals, targets), 1)),
-        f"Стоп-лосс — {price(invalidation)} USDT, {reference(stop)}. "
+        f"Stop Loss — {price(invalidation)} USDT, {reference(stop)}. "
         "Возврат к этой отметке отменит сценарий.",
     ]
     return "\n\n".join(line if line.endswith(".") else line + "." for line in lines)
@@ -178,10 +178,11 @@ def load_draft(root, now, draft_path=None):
     title = data.get("title", "").strip()
     if not 5 <= len(title) <= 130 or len(title.splitlines()) != 1:
         raise ValueError("An article title is required")
-    cover_path(data, story)
+    if data.get('text_only') is not True:
+        cover_path(data, story)
     body = data["text"].strip()
     closing = data.get("closing", "").strip()
-    if story.kind == "news":
+    if story.kind == "news" or data.get("article_type") == "education":
         text = body
     else:
         plan = format_plan(data.get("plan"), story)
@@ -274,8 +275,11 @@ def deliver(root, output, live, draft_path=None):
         LOG.info("Story already claimed or published")
         return
     output.mkdir(parents=True, exist_ok=True)
-    image = prepare_image(data, output, cover_path(data, story))
+    text_only = data.get("text_only") is True
+    image = None if text_only else prepare_image(data, output, cover_path(data, story))
     title = data["title"].strip()
+    if text_only:
+        text = title + "\n\n" + text
     (output / "title.txt").write_text(title + "\n", encoding="utf-8")
     (output / "post.txt").write_text(text + "\n", encoding="utf-8")
     if not live:
@@ -304,7 +308,7 @@ def deliver(root, output, live, draft_path=None):
         # A later collection step must not accidentally push a failed claim.
         git(root, "reset", "--hard", before_claim)
         raise
-    result = publish(text, image_path=image, article_title=title, news=story.kind == "news", trusted_author=True)
+    result = publish(text, image_path=image, article_title="" if text_only else title, news=story.kind == "news", trusted_author=True)
     if not result or not result.post_id:
         raise RuntimeError("Square did not confirm publication; claim retained")
     state.update(status="published", post_id=result.post_id, published_at=utcnow().isoformat())
