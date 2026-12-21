@@ -173,7 +173,7 @@ jobs:
         if: env.SQUARE_BRIDGE_LIVE == '1' && !inputs.dry_run
         run: |
           npx --yes skills add https://github.com/binance/binance-skills-hub --skill square-post -y
-          test -f "$SQUARE_SKILL_DIR/scripts/post-image.mjs"
+          test -f "$SQUARE_SKILL_DIR/scripts/post-text.mjs"
       - name: Authenticate to the private Drive folder
         id: drive-auth
         continue-on-error: ${{ env.SQUARE_DRIVE_MODE == 'shadow' }}
@@ -191,7 +191,7 @@ jobs:
         if: (env.SQUARE_DRIVE_MODE == 'shadow' || env.SQUARE_DRIVE_MODE == 'live') && steps.drive-auth.outcome == 'success'
         env:
           SQUARE_DRIVE_TOKEN: ${{ steps.drive-auth.outputs.access_token }}
-          SQUARE_DRIVE_PACKAGE_MODE: "1"
+          SQUARE_DRIVE_PACKAGE_MODE: "0"
           SQUARE_DRIVE_FOLDER_ID: "13lBKKkkEpywoXeZ2mdFBP7Zl69xzBcye"
         run: python -m squarebot.drive_queue "$RUNNER_TEMP/square-drive-draft.json"
       - name: Preview the Drive route without publishing
