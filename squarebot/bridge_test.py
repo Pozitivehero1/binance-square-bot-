@@ -61,7 +61,7 @@ class BridgeTest(unittest.TestCase):
             bridge.deliver(self.root, self.output, live=False)
         send.assert_not_called()
         text = (self.output / "post.txt").read_text()
-        self.assertLess(text.index("Лонг возможен"), text.index("Какой уровень"))
+        self.assertLess(text.index("LONG возможен"), text.index("Какой уровень"))
         self.assertIn("TP2 — 100000 USDT, максимум последних суток", text)
         self.assertFalse(final_text_reasons(text))
         self.assertEqual((self.output / "title.txt").read_text().strip(), self.draft["title"])
@@ -113,7 +113,7 @@ class BridgeTest(unittest.TestCase):
                 self.save()
                 bridge.deliver(self.root, self.output, live=False)
                 paragraphs = (self.output / "post.txt").read_text().strip().split("\n\n")
-                labels = ["Вход", *(f"TP{i}" for i in range(1, len(targets) + 1)), "Стоп-лосс"]
+                labels = ["Вход", *(f"TP{i}" for i in range(1, len(targets) + 1)), "Stop Loss"]
                 self.assertEqual(len(paragraphs[-len(labels)-2:-2]), len(labels))
                 for paragraph, label in zip(paragraphs[-len(labels)-2:-2], labels):
                     self.assertTrue(paragraph.startswith(f"{label} — "), paragraph)
