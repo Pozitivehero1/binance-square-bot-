@@ -1,35 +1,63 @@
 {
   "schema": 1,
-  "created_at": "2026-12-27T16:01:35.160568+00:00",
+  "created_at": "2026-12-27T16:21:07.390657+00:00",
   "stories": [
     {
-      "id": "742dd7fc94025ae1",
-      "kind": "mover",
+      "id": "5ac56bafe579afa3",
+      "kind": "reversal",
       "symbols": [
-        "SAHARA"
+        "STRK"
       ],
-      "headline": "Движение цены в контексте последних часов",
+      "headline": "Отскок полностью перекрыл падение предыдущего часа.",
       "facts": {
-        "f1": "$SAHARA: изменение за час -6.04%.",
-        "f2": "$SAHARA: изменение за четыре часа -3.63%.",
-        "low_1h": "$SAHARA: минимум 0.0045 USDT за час.",
-        "high_1h": "$SAHARA: максимум 0.00481 USDT за час.",
-        "low_4h": "$SAHARA: минимум 0.0045 USDT за четыре часа.",
-        "high_4h": "$SAHARA: максимум 0.00517 USDT за четыре часа.",
-        "low_24h": "$SAHARA: минимум 0.00389 USDT за двадцать четыре часа.",
-        "high_24h": "$SAHARA: максимум 0.00517 USDT за двадцать четыре часа.",
-        "last_close": "$SAHARA: последнее закрытие 0.00451 USDT."
+        "f1": "$STRK: изменение за час +0.81%.",
+        "f2": "$STRK: за предшествующий час изменение составляло -0.72%.",
+        "f3": "$STRK: изменение за два часа +0.08%.",
+        "f4": "Отскок полностью перекрыл падение предыдущего часа.",
+        "low_1h": "$STRK: минимум 0.06041 USDT за час.",
+        "high_1h": "$STRK: максимум 0.06145 USDT за час.",
+        "low_4h": "$STRK: минимум 0.06041 USDT за четыре часа.",
+        "high_4h": "$STRK: максимум 0.06272 USDT за четыре часа.",
+        "low_24h": "$STRK: минимум 0.05947 USDT за двадцать четыре часа.",
+        "high_24h": "$STRK: максимум 0.06767 USDT за двадцать четыре часа.",
+        "last_close": "$STRK: последнее закрытие 0.06128 USDT."
       },
-      "observed_at": "2026-12-27T16:00:00+00:00",
-      "score": 57.096367250650026,
+      "observed_at": "2026-12-27T16:20:00+00:00",
+      "score": 54.25695305562478,
       "source_url": "",
       "source_text": "",
-      "event_key": "mover:SAHARA:down:2026-12-27-16",
-      "chart_symbol": "SAHARAUSDT",
+      "event_key": "reversal:STRK:up:2026-12-27-16",
+      "chart_symbol": "STRKUSDT",
       "range_level": null
     },
     {
-      "id": "c03afdaf67478190",
+      "id": "1e3372e3fd6fcf75",
+      "kind": "mover",
+      "symbols": [
+        "PUMP"
+      ],
+      "headline": "Движение цены в контексте последних часов",
+      "facts": {
+        "f1": "$PUMP: изменение за час +3.97%.",
+        "f2": "$PUMP: изменение за четыре часа +5.70%.",
+        "low_1h": "$PUMP: минимум 0.003168 USDT за час.",
+        "high_1h": "$PUMP: максимум 0.00336 USDT за час.",
+        "low_4h": "$PUMP: минимум 0.003103 USDT за четыре часа.",
+        "high_4h": "$PUMP: максимум 0.00336 USDT за четыре часа.",
+        "low_24h": "$PUMP: минимум 0.003032 USDT за двадцать четыре часа.",
+        "high_24h": "$PUMP: максимум 0.00336 USDT за двадцать четыре часа.",
+        "last_close": "$PUMP: последнее закрытие 0.003302 USDT."
+      },
+      "observed_at": "2026-12-27T16:20:00+00:00",
+      "score": 48.14062026937434,
+      "source_url": "",
+      "source_text": "",
+      "event_key": "mover:PUMP:up:2026-12-27-16",
+      "chart_symbol": "PUMPUSDT",
+      "range_level": null
+    },
+    {
+      "id": "f354e3bbca759fae",
       "kind": "market_map",
       "symbols": [
         "BTC",
@@ -37,19 +65,19 @@
       ],
       "headline": "Рынок целиком: лидеры и ширина движения",
       "facts": {
-        "f1": "$BTC: изменение за час +0.19%.",
-        "f2": "$ETH: изменение за час +0.32%.",
-        "f3": "За час среди 27 ликвидных пар Binance выросли 16, снизились 8, без изменения 3.",
-        "low_1h": "$BTC: минимум 49761.21 USDT за час.",
-        "high_1h": "$BTC: максимум 49993.43 USDT за час.",
+        "f1": "$BTC: изменение за час +0.05%.",
+        "f2": "$ETH: изменение за час +0.18%.",
+        "f3": "За час среди 28 ликвидных пар Binance выросли 15, снизились 8, без изменения 5.",
+        "low_1h": "$BTC: минимум 49839.14 USDT за час.",
+        "high_1h": "$BTC: максимум 50042.87 USDT за час.",
         "low_4h": "$BTC: минимум 49258.09 USDT за четыре часа.",
         "high_4h": "$BTC: максимум 50145 USDT за четыре часа.",
         "low_24h": "$BTC: минимум 48966.67 USDT за двадцать четыре часа.",
         "high_24h": "$BTC: максимум 50228.04 USDT за двадцать четыре часа.",
-        "last_close": "$BTC: последнее закрытие 49939.69 USDT."
+        "last_close": "$BTC: последнее закрытие 49908.59 USDT."
       },
-      "observed_at": "2026-12-27T16:00:00+00:00",
-      "score": 45.94331200415687,
+      "observed_at": "2026-12-27T16:20:00+00:00",
+      "score": 45.24366393581299,
       "source_url": "",
       "source_text": "",
       "event_key": "market_map:BTC,ETH:broad_up:2026-12-27-16",
@@ -57,51 +85,25 @@
       "range_level": null
     },
     {
-      "id": "f22a4d8f4de2a343",
-      "kind": "mover",
-      "symbols": [
-        "BTC"
-      ],
-      "headline": "Движение цены в контексте последних часов",
-      "facts": {
-        "f1": "$BTC: изменение за час +0.19%.",
-        "f2": "$BTC: изменение за четыре часа -0.16%.",
-        "low_1h": "$BTC: минимум 49761.21 USDT за час.",
-        "high_1h": "$BTC: максимум 49993.43 USDT за час.",
-        "low_4h": "$BTC: минимум 49258.09 USDT за четыре часа.",
-        "high_4h": "$BTC: максимум 50145 USDT за четыре часа.",
-        "low_24h": "$BTC: минимум 48966.67 USDT за двадцать четыре часа.",
-        "high_24h": "$BTC: максимум 50228.04 USDT за двадцать четыре часа.",
-        "last_close": "$BTC: последнее закрытие 49939.69 USDT."
-      },
-      "observed_at": "2026-12-27T16:00:00+00:00",
-      "score": 45.081689044596295,
-      "source_url": "",
-      "source_text": "",
-      "event_key": "mover:BTC:up:2026-12-27-16",
-      "chart_symbol": "BTCUSDT",
-      "range_level": null
-    },
-    {
-      "id": "8d86fba2892befff",
+      "id": "20951324a6af37fc",
       "kind": "mover",
       "symbols": [
         "ETH"
       ],
       "headline": "Движение цены в контексте последних часов",
       "facts": {
-        "f1": "$ETH: изменение за час +0.32%.",
-        "f2": "$ETH: изменение за четыре часа +0.05%.",
-        "low_1h": "$ETH: минимум 1591.93 USDT за час.",
-        "high_1h": "$ETH: максимум 1600.41 USDT за час.",
+        "f1": "$ETH: изменение за час +0.18%.",
+        "f2": "$ETH: изменение за четыре часа +0.13%.",
+        "low_1h": "$ETH: минимум 1593.56 USDT за час.",
+        "high_1h": "$ETH: максимум 1602.27 USDT за час.",
         "low_4h": "$ETH: минимум 1566.92 USDT за четыре часа.",
         "high_4h": "$ETH: максимум 1603.05 USDT за четыре часа.",
         "low_24h": "$ETH: минимум 1566.92 USDT за двадцать четыре часа.",
         "high_24h": "$ETH: максимум 1604.5 USDT за двадцать четыре часа.",
-        "last_close": "$ETH: последнее закрытие 1599.32 USDT."
+        "last_close": "$ETH: последнее закрытие 1597.94 USDT."
       },
-      "observed_at": "2026-12-27T16:00:00+00:00",
-      "score": 44.416423928557684,
+      "observed_at": "2026-12-27T16:20:00+00:00",
+      "score": 43.84587465272111,
       "source_url": "",
       "source_text": "",
       "event_key": "mover:ETH:up:2026-12-27-16",
@@ -109,29 +111,55 @@
       "range_level": null
     },
     {
-      "id": "d6f7ff2dedb8a4c0",
+      "id": "1752125375a563cd",
       "kind": "mover",
       "symbols": [
         "SOL"
       ],
       "headline": "Движение цены в контексте последних часов",
       "facts": {
-        "f1": "$SOL: изменение за час +0.55%.",
-        "f2": "$SOL: изменение за четыре часа +0.31%.",
-        "low_1h": "$SOL: минимум 60.37 USDT за час.",
-        "high_1h": "$SOL: максимум 60.77 USDT за час.",
+        "f1": "$SOL: изменение за час +0.43%.",
+        "f2": "$SOL: изменение за четыре часа +0.60%.",
+        "low_1h": "$SOL: минимум 60.44 USDT за час.",
+        "high_1h": "$SOL: максимум 60.99 USDT за час.",
         "low_4h": "$SOL: минимум 59.68 USDT за четыре часа.",
-        "high_4h": "$SOL: максимум 60.81 USDT за четыре часа.",
+        "high_4h": "$SOL: максимум 60.99 USDT за четыре часа.",
         "low_24h": "$SOL: минимум 59.41 USDT за двадцать четыре часа.",
-        "high_24h": "$SOL: максимум 60.81 USDT за двадцать четыре часа.",
-        "last_close": "$SOL: последнее закрытие 60.77 USDT."
+        "high_24h": "$SOL: максимум 60.99 USDT за двадцать четыре часа.",
+        "last_close": "$SOL: последнее закрытие 60.78 USDT."
       },
-      "observed_at": "2026-12-27T16:00:00+00:00",
-      "score": 43.741960904194045,
+      "observed_at": "2026-12-27T16:20:00+00:00",
+      "score": 43.30757652490938,
       "source_url": "",
       "source_text": "",
       "event_key": "mover:SOL:up:2026-12-27-16",
       "chart_symbol": "SOLUSDT",
+      "range_level": null
+    },
+    {
+      "id": "93f6aeaade14e320",
+      "kind": "mover",
+      "symbols": [
+        "SAHARA"
+      ],
+      "headline": "Движение цены в контексте последних часов",
+      "facts": {
+        "f1": "$SAHARA: изменение за час -2.58%.",
+        "f2": "$SAHARA: изменение за четыре часа -1.94%.",
+        "low_1h": "$SAHARA: минимум 0.00449 USDT за час.",
+        "high_1h": "$SAHARA: максимум 0.00468 USDT за час.",
+        "low_4h": "$SAHARA: минимум 0.00449 USDT за четыре часа.",
+        "high_4h": "$SAHARA: максимум 0.00517 USDT за четыре часа.",
+        "low_24h": "$SAHARA: минимум 0.00389 USDT за двадцать четыре часа.",
+        "high_24h": "$SAHARA: максимум 0.00517 USDT за двадцать четыре часа.",
+        "last_close": "$SAHARA: последнее закрытие 0.00454 USDT."
+      },
+      "observed_at": "2026-12-27T16:20:00+00:00",
+      "score": 43.24793299184769,
+      "source_url": "",
+      "source_text": "",
+      "event_key": "mover:SAHARA:down:2026-12-27-16",
+      "chart_symbol": "SAHARAUSDT",
       "range_level": null
     },
     {
@@ -143,7 +171,7 @@
       "headline": "The West is building walls. Build your plan B first",
       "facts": {},
       "observed_at": "2026-12-27T14:00:00+00:00",
-      "score": 64.97457518138889,
+      "score": 64.64918423027778,
       "source_url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first",
       "source_text": "The West is building walls. Build your plan B first I sold my apartment and moved my savings into Bitcoin, but taking my money with",
       "event_key": "news:a22fa8b51db513e7",
@@ -159,7 +187,7 @@
       "headline": "Bitcoin’s government adoption came with a hefty price tag in 2026",
       "facts": {},
       "observed_at": "2026-12-27T12:00:00+00:00",
-      "score": 62.974575181388886,
+      "score": 62.649184230277775,
       "source_url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026",
       "source_text": "Bitcoin’s government adoption came with a hefty price tag in 2026 Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of",
       "event_key": "news:b9a2fd677c5635ac",
