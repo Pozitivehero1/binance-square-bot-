@@ -1,57 +1,111 @@
 {
   "schema": 1,
-  "created_at": "2027-01-01T04:01:36.157938+00:00",
+  "created_at": "2027-01-01T04:21:13.695475+00:00",
   "stories": [
     {
-      "id": "f3996d11ab4f3ab9",
+      "id": "4d82206a1fdb526e",
       "kind": "reversal",
       "symbols": [
-        "PUMP"
+        "BANANA"
       ],
-      "headline": "Падение забрало только часть роста предыдущего часа.",
+      "headline": "Отскок полностью перекрыл падение предыдущего часа.",
       "facts": {
-        "f1": "$PUMP: изменение за час -1.69%.",
-        "f2": "$PUMP: за предшествующий час изменение составляло +1.85%.",
-        "f3": "$PUMP: изменение за два часа +0.14%.",
-        "f4": "Падение забрало только часть роста предыдущего часа.",
-        "low_1h": "$PUMP: минимум 0.003614 USDT за час.",
-        "high_1h": "$PUMP: максимум 0.003683 USDT за час.",
-        "low_4h": "$PUMP: минимум 0.00359 USDT за четыре часа.",
-        "high_4h": "$PUMP: максимум 0.003752 USDT за четыре часа.",
-        "low_24h": "$PUMP: минимум 0.003531 USDT за двадцать четыре часа.",
-        "high_24h": "$PUMP: максимум 0.003886 USDT за двадцать четыре часа.",
-        "last_close": "$PUMP: последнее закрытие 0.003617 USDT."
+        "f1": "$BANANA: изменение за час +6.17%.",
+        "f2": "$BANANA: за предшествующий час изменение составляло -4.65%.",
+        "f3": "$BANANA: изменение за два часа +1.24%.",
+        "f4": "Отскок полностью перекрыл падение предыдущего часа.",
+        "low_1h": "$BANANA: минимум 4.985 USDT за час.",
+        "high_1h": "$BANANA: максимум 5.49 USDT за час.",
+        "low_4h": "$BANANA: минимум 4.615 USDT за четыре часа.",
+        "high_4h": "$BANANA: максимум 5.49 USDT за четыре часа.",
+        "low_24h": "$BANANA: минимум 3.682 USDT за двадцать четыре часа.",
+        "high_24h": "$BANANA: максимум 5.49 USDT за двадцать четыре часа.",
+        "last_close": "$BANANA: последнее закрытие 5.315 USDT."
       },
-      "observed_at": "2027-01-01T04:00:00+00:00",
-      "score": 56.78819297192044,
+      "observed_at": "2027-01-01T04:20:00+00:00",
+      "score": 66.65765074610611,
       "source_url": "",
       "source_text": "",
-      "event_key": "reversal:PUMP:down:2027-01-01-04",
-      "chart_symbol": "PUMPUSDT",
+      "event_key": "reversal:BANANA:up:2027-01-01-04",
+      "chart_symbol": "BANANAUSDT",
       "range_level": null
     },
     {
-      "id": "e579ccb67dcbf91d",
+      "id": "393d978cdce45843",
+      "kind": "reversal",
+      "symbols": [
+        "TURBO"
+      ],
+      "headline": "Отскок полностью перекрыл падение предыдущего часа.",
+      "facts": {
+        "f1": "$TURBO: изменение за час +4.27%.",
+        "f2": "$TURBO: за предшествующий час изменение составляло -0.77%.",
+        "f3": "$TURBO: изменение за два часа +3.47%.",
+        "f4": "Отскок полностью перекрыл падение предыдущего часа.",
+        "low_1h": "$TURBO: минимум 0.000513 USDT за час.",
+        "high_1h": "$TURBO: максимум 0.000547 USDT за час.",
+        "low_4h": "$TURBO: минимум 0.000506 USDT за четыре часа.",
+        "high_4h": "$TURBO: максимум 0.000547 USDT за четыре часа.",
+        "low_24h": "$TURBO: минимум 0.000459 USDT за двадцать четыре часа.",
+        "high_24h": "$TURBO: максимум 0.000635 USDT за двадцать четыре часа.",
+        "last_close": "$TURBO: последнее закрытие 0.000537 USDT."
+      },
+      "observed_at": "2027-01-01T04:20:00+00:00",
+      "score": 64.06763626460852,
+      "source_url": "",
+      "source_text": "",
+      "event_key": "reversal:TURBO:up:2027-01-01-04",
+      "chart_symbol": "TURBOUSDT",
+      "range_level": null
+    },
+    {
+      "id": "340e2a1bcf11dfae",
+      "kind": "mover",
+      "symbols": [
+        "BANANA"
+      ],
+      "headline": "Движение цены в контексте последних часов",
+      "facts": {
+        "f1": "$BANANA: изменение за час +6.17%.",
+        "f2": "$BANANA: изменение за четыре часа +8.56%.",
+        "low_1h": "$BANANA: минимум 4.985 USDT за час.",
+        "high_1h": "$BANANA: максимум 5.49 USDT за час.",
+        "low_4h": "$BANANA: минимум 4.615 USDT за четыре часа.",
+        "high_4h": "$BANANA: максимум 5.49 USDT за четыре часа.",
+        "low_24h": "$BANANA: минимум 3.682 USDT за двадцать четыре часа.",
+        "high_24h": "$BANANA: максимум 5.49 USDT за двадцать четыре часа.",
+        "last_close": "$BANANA: последнее закрытие 5.315 USDT."
+      },
+      "observed_at": "2027-01-01T04:20:00+00:00",
+      "score": 58.34802230024114,
+      "source_url": "",
+      "source_text": "",
+      "event_key": "mover:BANANA:up:2027-01-01-04",
+      "chart_symbol": "BANANAUSDT",
+      "range_level": null
+    },
+    {
+      "id": "376f68dad89e03cc",
       "kind": "reversal",
       "symbols": [
         "PROVE"
       ],
       "headline": "Падение забрало только часть роста предыдущего часа.",
       "facts": {
-        "f1": "$PROVE: изменение за час -2.10%.",
-        "f2": "$PROVE: за предшествующий час изменение составляло +4.49%.",
-        "f3": "$PROVE: изменение за два часа +2.29%.",
+        "f1": "$PROVE: изменение за час -1.92%.",
+        "f2": "$PROVE: за предшествующий час изменение составляло +2.25%.",
+        "f3": "$PROVE: изменение за два часа +0.28%.",
         "f4": "Падение забрало только часть роста предыдущего часа.",
-        "low_1h": "$PROVE: минимум 0.1065 USDT за час.",
-        "high_1h": "$PROVE: максимум 0.1099 USDT за час.",
+        "low_1h": "$PROVE: минимум 0.1064 USDT за час.",
+        "high_1h": "$PROVE: максимум 0.1096 USDT за час.",
         "low_4h": "$PROVE: минимум 0.1022 USDT за четыре часа.",
         "high_4h": "$PROVE: максимум 0.1116 USDT за четыре часа.",
         "low_24h": "$PROVE: минимум 0.1022 USDT за двадцать четыре часа.",
         "high_24h": "$PROVE: максимум 0.145 USDT за двадцать четыре часа.",
-        "last_close": "$PROVE: последнее закрытие 0.1071 USDT."
+        "last_close": "$PROVE: последнее закрытие 0.1072 USDT."
       },
-      "observed_at": "2027-01-01T04:00:00+00:00",
-      "score": 56.551603376453876,
+      "observed_at": "2027-01-01T04:20:00+00:00",
+      "score": 55.98502895731366,
       "source_url": "",
       "source_text": "",
       "event_key": "reversal:PROVE:down:2027-01-01-04",
@@ -59,25 +113,53 @@
       "range_level": null
     },
     {
-      "id": "efa6bcc47abd6841",
+      "id": "93943156fa3ac6be",
+      "kind": "reversal",
+      "symbols": [
+        "C98"
+      ],
+      "headline": "Падение забрало только часть роста предыдущего часа.",
+      "facts": {
+        "f1": "$C98: изменение за час -1.08%.",
+        "f2": "$C98: за предшествующий час изменение составляло +2.89%.",
+        "f3": "$C98: изменение за два часа +1.78%.",
+        "f4": "Падение забрало только часть роста предыдущего часа.",
+        "low_1h": "$C98: минимум 0.00899 USDT за час.",
+        "high_1h": "$C98: максимум 0.00945 USDT за час.",
+        "low_4h": "$C98: минимум 0.00874 USDT за четыре часа.",
+        "high_4h": "$C98: максимум 0.01042 USDT за четыре часа.",
+        "low_24h": "$C98: минимум 0.007 USDT за двадцать четыре часа.",
+        "high_24h": "$C98: максимум 0.01214 USDT за двадцать четыре часа.",
+        "last_close": "$C98: последнее закрытие 0.00917 USDT."
+      },
+      "observed_at": "2027-01-01T04:20:00+00:00",
+      "score": 54.03250532162969,
+      "source_url": "",
+      "source_text": "",
+      "event_key": "reversal:C98:down:2027-01-01-04",
+      "chart_symbol": "C98USDT",
+      "range_level": null
+    },
+    {
+      "id": "63cb8f565fc58abb",
       "kind": "mover",
       "symbols": [
         "TURBO"
       ],
       "headline": "Движение цены в контексте последних часов",
       "facts": {
-        "f1": "$TURBO: изменение за час +5.42%.",
-        "f2": "$TURBO: изменение за четыре часа +1.49%.",
+        "f1": "$TURBO: изменение за час +4.27%.",
+        "f2": "$TURBO: изменение за четыре часа +2.48%.",
         "low_1h": "$TURBO: минимум 0.000513 USDT за час.",
         "high_1h": "$TURBO: максимум 0.000547 USDT за час.",
         "low_4h": "$TURBO: минимум 0.000506 USDT за четыре часа.",
         "high_4h": "$TURBO: максимум 0.000547 USDT за четыре часа.",
         "low_24h": "$TURBO: минимум 0.000459 USDT за двадцать четыре часа.",
         "high_24h": "$TURBO: максимум 0.000635 USDT за двадцать четыре часа.",
-        "last_close": "$TURBO: последнее закрытие 0.000545 USDT."
+        "last_close": "$TURBO: последнее закрытие 0.000537 USDT."
       },
-      "observed_at": "2027-01-01T04:00:00+00:00",
-      "score": 54.913480815907214,
+      "observed_at": "2027-01-01T04:20:00+00:00",
+      "score": 50.33948092480269,
       "source_url": "",
       "source_text": "",
       "event_key": "mover:TURBO:up:2027-01-01-04",
@@ -85,109 +167,25 @@
       "range_level": null
     },
     {
-      "id": "e1cca30d434f78cd",
-      "kind": "reversal",
-      "symbols": [
-        "UNI"
-      ],
-      "headline": "Падение забрало только часть роста предыдущего часа.",
-      "facts": {
-        "f1": "$UNI: изменение за час -1.01%.",
-        "f2": "$UNI: за предшествующий час изменение составляло +1.59%.",
-        "f3": "$UNI: изменение за два часа +0.57%.",
-        "f4": "Падение забрало только часть роста предыдущего часа.",
-        "low_1h": "$UNI: минимум 4.793 USDT за час.",
-        "high_1h": "$UNI: максимум 4.848 USDT за час.",
-        "low_4h": "$UNI: минимум 4.762 USDT за четыре часа.",
-        "high_4h": "$UNI: максимум 4.848 USDT за четыре часа.",
-        "low_24h": "$UNI: минимум 4.748 USDT за двадцать четыре часа.",
-        "high_24h": "$UNI: максимум 5.034 USDT за двадцать четыре часа.",
-        "last_close": "$UNI: последнее закрытие 4.796 USDT."
-      },
-      "observed_at": "2027-01-01T04:00:00+00:00",
-      "score": 54.623252144716005,
-      "source_url": "",
-      "source_text": "",
-      "event_key": "reversal:UNI:down:2027-01-01-04",
-      "chart_symbol": "UNIUSDT",
-      "range_level": null
-    },
-    {
-      "id": "3d7ac2dfdbf84f6d",
-      "kind": "reversal",
-      "symbols": [
-        "BANANA"
-      ],
-      "headline": "Падение забрало только часть роста предыдущего часа.",
-      "facts": {
-        "f1": "$BANANA: изменение за час -0.94%.",
-        "f2": "$BANANA: за предшествующий час изменение составляло +3.25%.",
-        "f3": "$BANANA: изменение за два часа +2.28%.",
-        "f4": "Падение забрало только часть роста предыдущего часа.",
-        "low_1h": "$BANANA: минимум 4.934 USDT за час.",
-        "high_1h": "$BANANA: максимум 5.49 USDT за час.",
-        "low_4h": "$BANANA: минимум 4.54 USDT за четыре часа.",
-        "high_4h": "$BANANA: максимум 5.49 USDT за четыре часа.",
-        "low_24h": "$BANANA: минимум 3.682 USDT за двадцать четыре часа.",
-        "high_24h": "$BANANA: максимум 5.49 USDT за двадцать четыре часа.",
-        "last_close": "$BANANA: последнее закрытие 5.163 USDT."
-      },
-      "observed_at": "2027-01-01T04:00:00+00:00",
-      "score": 54.46451036946012,
-      "source_url": "",
-      "source_text": "",
-      "event_key": "reversal:BANANA:down:2027-01-01-04",
-      "chart_symbol": "BANANAUSDT",
-      "range_level": null
-    },
-    {
-      "id": "d3d33feb4d92b662",
-      "kind": "market_map",
-      "symbols": [
-        "BTC",
-        "ETH"
-      ],
-      "headline": "Рынок целиком: лидеры и ширина движения",
-      "facts": {
-        "f1": "$BTC: изменение за час -0.23%.",
-        "f2": "$ETH: изменение за час -0.15%.",
-        "f3": "За час среди 39 ликвидных пар Binance выросли 12, снизились 24, без изменения 3.",
-        "low_1h": "$BTC: минимум 49212.05 USDT за час.",
-        "high_1h": "$BTC: максимум 49414.48 USDT за час.",
-        "low_4h": "$BTC: минимум 49080.65 USDT за четыре часа.",
-        "high_4h": "$BTC: максимум 49489.39 USDT за четыре часа.",
-        "low_24h": "$BTC: минимум 48874.01 USDT за двадцать четыре часа.",
-        "high_24h": "$BTC: максимум 51475.19 USDT за двадцать четыре часа.",
-        "last_close": "$BTC: последнее закрытие 49224.57 USDT."
-      },
-      "observed_at": "2027-01-01T04:00:00+00:00",
-      "score": 46.1363751527767,
-      "source_url": "",
-      "source_text": "",
-      "event_key": "market_map:BTC,ETH:broad_down:2027-01-01-04",
-      "chart_symbol": "BTCUSDT",
-      "range_level": null
-    },
-    {
-      "id": "3576596753acc03e",
+      "id": "df2c0d6079050e68",
       "kind": "mover",
       "symbols": [
         "BTC"
       ],
       "headline": "Движение цены в контексте последних часов",
       "facts": {
-        "f1": "$BTC: изменение за час -0.23%.",
-        "f2": "$BTC: изменение за четыре часа -0.32%.",
-        "low_1h": "$BTC: минимум 49212.05 USDT за час.",
-        "high_1h": "$BTC: максимум 49414.48 USDT за час.",
+        "f1": "$BTC: изменение за час -0.16%.",
+        "f2": "$BTC: изменение за четыре часа -0.46%.",
+        "low_1h": "$BTC: минимум 49206.11 USDT за час.",
+        "high_1h": "$BTC: максимум 49366.3 USDT за час.",
         "low_4h": "$BTC: минимум 49080.65 USDT за четыре часа.",
         "high_4h": "$BTC: максимум 49489.39 USDT за четыре часа.",
         "low_24h": "$BTC: минимум 48874.01 USDT за двадцать четыре часа.",
         "high_24h": "$BTC: максимум 51475.19 USDT за двадцать четыре часа.",
-        "last_close": "$BTC: последнее закрытие 49224.57 USDT."
+        "last_close": "$BTC: последнее закрытие 49248.91 USDT."
       },
-      "observed_at": "2027-01-01T04:00:00+00:00",
-      "score": 46.09762077497025,
+      "observed_at": "2027-01-01T04:20:00+00:00",
+      "score": 45.83416171271896,
       "source_url": "",
       "source_text": "",
       "event_key": "mover:BTC:down:2027-01-01-04",
@@ -195,55 +193,57 @@
       "range_level": null
     },
     {
-      "id": "22e61bda98576862",
-      "kind": "mover",
+      "id": "28355ae9e792bcb8",
+      "kind": "market_map",
       "symbols": [
-        "SOL"
+        "BTC",
+        "ETH"
       ],
-      "headline": "Движение цены в контексте последних часов",
+      "headline": "Рынок целиком: лидеры и ширина движения",
       "facts": {
-        "f1": "$SOL: изменение за час -0.23%.",
-        "f2": "$SOL: изменение за четыре часа +0.35%.",
-        "low_1h": "$SOL: минимум 59.96 USDT за час.",
-        "high_1h": "$SOL: максимум 60.24 USDT за час.",
-        "low_4h": "$SOL: минимум 59.47 USDT за четыре часа.",
-        "high_4h": "$SOL: максимум 60.24 USDT за четыре часа.",
-        "low_24h": "$SOL: минимум 59.05 USDT за двадцать четыре часа.",
-        "high_24h": "$SOL: максимум 63.07 USDT за двадцать четыре часа.",
-        "last_close": "$SOL: последнее закрытие 60.02 USDT."
+        "f1": "$BTC: изменение за час -0.16%.",
+        "f2": "$ETH: изменение за час -0.14%.",
+        "f3": "За час среди 39 ликвидных пар Binance выросли 15, снизились 19, без изменения 5.",
+        "low_1h": "$BTC: минимум 49206.11 USDT за час.",
+        "high_1h": "$BTC: максимум 49366.3 USDT за час.",
+        "low_4h": "$BTC: минимум 49080.65 USDT за четыре часа.",
+        "high_4h": "$BTC: максимум 49489.39 USDT за четыре часа.",
+        "low_24h": "$BTC: минимум 48874.01 USDT за двадцать четыре часа.",
+        "high_24h": "$BTC: максимум 51475.19 USDT за двадцать четыре часа.",
+        "last_close": "$BTC: последнее закрытие 49248.91 USDT."
       },
-      "observed_at": "2027-01-01T04:00:00+00:00",
-      "score": 43.82908852392107,
+      "observed_at": "2027-01-01T04:20:00+00:00",
+      "score": 45.819889802918304,
       "source_url": "",
       "source_text": "",
-      "event_key": "mover:SOL:down:2027-01-01-04",
-      "chart_symbol": "SOLUSDT",
+      "event_key": "market_map:BTC,ETH:broad_down:2027-01-01-04",
+      "chart_symbol": "BTCUSDT",
       "range_level": null
     },
     {
-      "id": "c464fc7df0355289",
+      "id": "c82c17e24804eb18",
       "kind": "mover",
       "symbols": [
-        "MINA"
+        "STRK"
       ],
       "headline": "Движение цены в контексте последних часов",
       "facts": {
-        "f1": "$MINA: изменение за час +2.46%.",
-        "f2": "$MINA: изменение за четыре часа +1.30%.",
-        "low_1h": "$MINA: минимум 0.04097 USDT за час.",
-        "high_1h": "$MINA: максимум 0.04249 USDT за час.",
-        "low_4h": "$MINA: минимум 0.0398 USDT за четыре часа.",
-        "high_4h": "$MINA: максимум 0.04341 USDT за четыре часа.",
-        "low_24h": "$MINA: минимум 0.03657 USDT за двадцать четыре часа.",
-        "high_24h": "$MINA: максимум 0.053 USDT за двадцать четыре часа.",
-        "last_close": "$MINA: последнее закрытие 0.042 USDT."
+        "f1": "$STRK: изменение за час +2.43%.",
+        "f2": "$STRK: изменение за четыре часа +1.59%.",
+        "low_1h": "$STRK: минимум 0.07729 USDT за час.",
+        "high_1h": "$STRK: максимум 0.08012 USDT за час.",
+        "low_4h": "$STRK: минимум 0.07556 USDT за четыре часа.",
+        "high_4h": "$STRK: максимум 0.08012 USDT за четыре часа.",
+        "low_24h": "$STRK: минимум 0.07336 USDT за двадцать четыре часа.",
+        "high_24h": "$STRK: максимум 0.08539 USDT за двадцать четыре часа.",
+        "last_close": "$STRK: последнее закрытие 0.07981 USDT."
       },
-      "observed_at": "2027-01-01T04:00:00+00:00",
-      "score": 43.36692998476339,
+      "observed_at": "2027-01-01T04:20:00+00:00",
+      "score": 44.511282635910675,
       "source_url": "",
       "source_text": "",
-      "event_key": "mover:MINA:up:2027-01-01-04",
-      "chart_symbol": "MINAUSDT",
+      "event_key": "mover:STRK:up:2027-01-01-04",
+      "chart_symbol": "STRKUSDT",
       "range_level": null
     },
     {
@@ -255,7 +255,7 @@
       "headline": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
       "facts": {},
       "observed_at": "2026-12-31T18:01:03+00:00",
-      "score": 56.991995564166665,
+      "score": 56.66471111888889,
       "source_url": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
       "source_text": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars",
       "event_key": "news:3d7288de38395ed9",
@@ -271,7 +271,7 @@
       "headline": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
       "facts": {},
       "observed_at": "2026-12-31T17:32:01+00:00",
-      "score": 56.508105343611106,
+      "score": 56.18081555222222,
       "source_url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session",
       "source_text": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session Bitcoin sought to close the yearly candle above a key psychological level",
       "event_key": "news:7528be3c4ff0a707",
@@ -287,26 +287,10 @@
       "headline": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
       "facts": {},
       "observed_at": "2026-12-31T16:59:29+00:00",
-      "score": 55.965883121388885,
+      "score": 55.63859333,
       "source_url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk",
       "source_text": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within",
       "event_key": "news:9c1198d3ad9190fe",
-      "chart_symbol": "",
-      "range_level": null
-    },
-    {
-      "id": "16ea6d26c29bb34b",
-      "kind": "news",
-      "symbols": [
-        "BTC"
-      ],
-      "headline": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
-      "facts": {},
-      "observed_at": "2026-12-31T16:02:46+00:00",
-      "score": 55.02058375166666,
-      "source_url": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
-      "source_text": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes The president approved a 15% tariff on copper",
-      "event_key": "news:16ea6d26c29bb34b",
       "chart_symbol": "",
       "range_level": null
     },
@@ -323,6 +307,22 @@
       "source_url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return",
       "source_text": "Bitcoin active addresses fall 11% in a week to lowest since 2019 Bitcoin transaction fees fell to their lowest level since January 2020, even as",
       "event_key": "news:5fa551817cc50b45",
+      "chart_symbol": "",
+      "range_level": null
+    },
+    {
+      "id": "8d59a46ae7c74ea6",
+      "kind": "news",
+      "symbols": [
+        "BTC"
+      ],
+      "headline": "How AI and Quantum Fears Crashed Bitcoin in 2026",
+      "facts": {},
+      "observed_at": "2026-12-31T16:01:03+00:00",
+      "score": 55,
+      "source_url": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
+      "source_text": "How AI and Quantum Fears Crashed Bitcoin in 2026 In one week in December, a government warning and a vague disclosure from AI labs sent",
+      "event_key": "news:8d59a46ae7c74ea6",
       "chart_symbol": "",
       "range_level": null
     }
